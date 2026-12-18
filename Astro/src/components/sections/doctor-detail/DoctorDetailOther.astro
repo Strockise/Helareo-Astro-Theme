@@ -1,0 +1,60 @@
+---
+import { doctorUrl, type Doctor } from '../../../lib/strapi';
+
+interface Props {
+  doctors: Doctor[];
+}
+
+const { doctors } = Astro.props;
+---
+
+<section class="section_doctor-detail-other">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="doctor-detail-other-wrapper">
+        <div data-reveal="up" class="doctor-detail-other-header">
+          <div class="section-header">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">Care team</div>
+            </div>
+            <h2 class="heading-style-2">Meet more of our specialists</h2>
+          </div>
+          <div class="doctor-detail-other-buttons">
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;2944c5e9-8680-28ac-693c-055ad6b33ae4&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/doctors" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;2944c5e9-8680-28ac-693c-055ad6b33ae4&quot;]]]" class="primary-button-text">All doctors</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;2944c5e9-8680-28ac-693c-055ad6b33ae4&quot;]]]" class="primary-button-text-clone">All doctors</div>
+              </div>
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;2944c5e9-8680-28ac-693c-055ad6b33ae4&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                </svg></div>
+            </a>
+          </div>
+        </div>
+        <div class="w-dyn-list">
+          <div data-reveal="stagger" role="list" class="doctor-detail-other-list w-dyn-items">
+            {doctors.map((item, i) => (
+              <div role="listitem" class="doctor-detail-other-item w-dyn-item">
+                <div class="doctor-detail-other-card">
+                  <a aria-hidden="true" data-img-hover="" tabindex="-1" href={doctorUrl(item)} class="doctor-detail-other-image-link w-inline-block"><img src={item.photo?.url} alt={item.name} class="doctor-detail-cover-image"></a>
+                  <div class="doctor-detail-other-body">
+                    <a href={doctorUrl(item)} class="doctor-detail-other-title-link w-inline-block">
+                      <h3 class="doctor-detail-other-name">{item.name}</h3>
+                    </a>
+                    <div class="doctor-detail-other-role">{item.role}</div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {doctors.length === 0 && (
+            <div class="w-dyn-empty">
+              <div class="doctor-detail-empty-text">Our full care team is listed on the Doctors page. Call +1 (555) 018-2460 and we’ll help you choose.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

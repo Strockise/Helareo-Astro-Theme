@@ -1,0 +1,29 @@
+---
+/** Dark page header used by the Licenses, Instructions and Changelog pages. */
+interface Props {
+  label: string;
+  title: string;
+  text: string;
+}
+
+const { label, title, text } = Astro.props;
+---
+
+<section class="section_utility-hero">
+  <div class="container-main">
+    <div class="utility-hero-wrapper">
+      <div class="section-heading-text-block">
+        <div data-hero="1" class="section-label is-dark">
+          <div class="section-label-dot"></div>
+          <div class="section-label-text">{label}</div>
+        </div>
+        <div class="section-title-block max-width-27">
+          <h1 data-hero="2" class="heading-style-1 text-color-white">{title}</h1>
+        </div>
+      </div>
+      <div class="section-summary-block max-width-24">
+        <p data-hero="3" class="text-size-large text-color-white-muted">{text}</p>
+      </div>
+    </div>
+  </div>
+</section>

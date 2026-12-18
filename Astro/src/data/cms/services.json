@@ -1,0 +1,891 @@
+[
+  {
+    "id": 2,
+    "documentId": "gj3c5sunuph24o1y3oy2zk83",
+    "name": "Primary Care",
+    "slug": "primary-care",
+    "number": "01",
+    "excerpt": "Everyday care, check-ups and long-term health planning with a family doctor who knows you and your history.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Primary care is your first stop for almost every health question. Our family physicians look after adults and children for routine check-ups, new symptoms, ongoing conditions and the small worries that are easier to talk through in person."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Because you see the same doctor over time, your care builds on what came before. We keep your history, test results and medications in one place, so nothing is missed when you need a referral to one of our specialists."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "What to expect at your visit"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Most appointments last 20 to 30 minutes. Your doctor will listen first, examine you if needed, explain your options in plain language and agree on a clear next step with you before you leave."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Annual physicals and preventive screenings"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Colds, flu and seasonal infections"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "High blood pressure and cholesterol"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Type 2 diabetes management"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Vaccinations for adults and children"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Referrals and care coordination"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 1,
+    "featured": true,
+    "metaDescription": "Primary care at Helareo Medical Center: annual check-ups, everyday illness, chronic conditions and vaccinations with a family doctor who knows your history.",
+    "createdAt": "2026-12-18T12:54:59.491Z",
+    "updatedAt": "2026-12-18T12:54:59.491Z",
+    "publishedAt": "2026-12-18T12:54:59.503Z",
+    "image": {
+      "url": "/cms/svc_primary_care_ce27033c1d.webp",
+      "alternativeText": "Primary Care",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_primary_care_d77de88b4c.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 4,
+    "documentId": "y7rfqcsk8d8qzstxowpo9xtx",
+    "name": "Cardiology",
+    "slug": "cardiology",
+    "number": "02",
+    "excerpt": "Heart checks, diagnostics and ongoing care for blood pressure, rhythm problems and heart disease, close to home.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our cardiology team helps you understand and look after your heart, whether you have a family history to keep an eye on, new symptoms such as chest discomfort or palpitations, or a long-term condition that needs regular review."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Most tests happen on site, including ECGs, echocardiograms and ambulatory blood pressure monitoring, so you get answers faster and make fewer trips between clinics."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Care that continues after the test"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Your cardiologist will talk you through every result, agree on a plan that fits your daily life and share updates with your family doctor, so everyone involved in your care is on the same page."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "High blood pressure"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Chest pain and shortness of breath"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Palpitations and irregular heartbeat"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "High cholesterol and heart disease risk"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Heart failure follow-up"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Cardiac rehabilitation and lifestyle support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 2,
+    "featured": true,
+    "metaDescription": "Cardiology at Helareo Medical Center: on-site ECG and echo tests, blood pressure and rhythm care, and clear heart health plans from experienced cardiologists.",
+    "createdAt": "2026-12-18T12:55:00.184Z",
+    "updatedAt": "2026-12-18T12:55:00.184Z",
+    "publishedAt": "2026-12-18T12:55:00.193Z",
+    "image": {
+      "url": "/cms/svc_cardiology_5ddf6d25b4.webp",
+      "alternativeText": "Cardiology",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_cardiology_540c36bbf8.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 6,
+    "documentId": "q749f35lpswoze4kswd1zrn0",
+    "name": "Pediatrics",
+    "slug": "pediatrics",
+    "number": "03",
+    "excerpt": "Gentle, thorough care for babies, children and teens, from newborn checks and vaccines to everyday illness.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our pediatric clinic is built around children and the parents who look after them. From the first newborn visit to the teenage years, we track growth and development, keep vaccinations on schedule and help with the coughs, rashes and fevers that come with growing up."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Appointments are unhurried and child friendly. We explain things to children at their level and give parents clear, practical advice to take home."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Same-day appointments for sick children"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We keep time free every weekday for children who become unwell, so you can usually be seen on the day you call."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Newborn and well-child check-ups"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Childhood vaccinations"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Coughs, colds, ear infections and fevers"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Asthma and allergies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Growth, feeding and sleep concerns"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "School, sports and camp physicals"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 3,
+    "featured": true,
+    "metaDescription": "Pediatrics at Helareo Medical Center: newborn and well-child checks, vaccines, same-day sick visits and friendly care for babies, children and teenagers.",
+    "createdAt": "2026-12-18T12:55:00.863Z",
+    "updatedAt": "2026-12-18T12:55:00.863Z",
+    "publishedAt": "2026-12-18T12:55:00.879Z",
+    "image": {
+      "url": "/cms/svc_pediatrics_a3aaab39c1.webp",
+      "alternativeText": "Pediatrics",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_pediatrics_245087e87d.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 8,
+    "documentId": "xup6kn5hbslxlyebi3e1lryg",
+    "name": "Dental Care",
+    "slug": "dental-care",
+    "number": "04",
+    "excerpt": "Check-ups, cleanings and restorative treatment in a calm setting, for healthy smiles at every age.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Good oral health supports your overall health. Our dental team offers regular check-ups and professional cleanings alongside fillings, crowns and other restorative treatment, all explained clearly before we begin."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "If you feel nervous about the dentist, tell us. We take extra time, explain each step as we go and agree on a signal you can use to pause whenever you need to."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Dental care for the whole family"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Children and adults can be seen on the same visit, and we will remind you when your next check-up is due."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Routine check-ups and cleanings"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fillings and tooth-colored restorations"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Crowns and bridges"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Gum care and sensitive teeth"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Teeth whitening"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Children's dental care"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 4,
+    "featured": true,
+    "metaDescription": "Dental care at Helareo Medical Center: check-ups, cleanings, fillings, crowns and gum care for adults and children, in a calm and patient-friendly clinic.",
+    "createdAt": "2026-12-18T12:55:01.618Z",
+    "updatedAt": "2026-12-18T12:55:01.618Z",
+    "publishedAt": "2026-12-18T12:55:01.625Z",
+    "image": {
+      "url": "/cms/svc_dental_b179e2244c.webp",
+      "alternativeText": "Dental Care",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_dental_7a537d8c74.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 10,
+    "documentId": "lby7rxqo25u7gna1hzftqvvc",
+    "name": "Dermatology",
+    "slug": "dermatology",
+    "number": "05",
+    "excerpt": "Expert care for skin, hair and nails, including skin checks, acne, eczema and long-term skin conditions.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Your skin changes throughout your life, and our dermatologists help you look after it. We diagnose and treat common and complex skin, hair and nail conditions, and offer full-body skin checks to spot changes early."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Treatment plans are practical and tailored to your skin type, your routine and your budget, with clear guidance on what to expect and when."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Skin checks you can rely on"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "A yearly skin check takes about 15 minutes. Your dermatologist examines any moles or spots that concern you and records them, so changes are easy to compare over time."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Full-body skin and mole checks"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Acne and rosacea"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Eczema and psoriasis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Rashes, hives and skin allergies"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Hair loss and scalp conditions"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Nail conditions"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 5,
+    "featured": false,
+    "metaDescription": "Dermatology at Helareo Medical Center: skin and mole checks, acne, eczema, psoriasis and hair care with clear, practical treatment plans for your skin type.",
+    "createdAt": "2026-12-18T12:55:02.203Z",
+    "updatedAt": "2026-12-18T12:55:02.203Z",
+    "publishedAt": "2026-12-18T12:55:02.216Z",
+    "image": {
+      "url": "/cms/svc_dermatology_cfd4cfc6f1.webp",
+      "alternativeText": "Dermatology",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_dermatology_3268fc1c89.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 12,
+    "documentId": "qtqpm8wyz1npoe1dhmlvcfp3",
+    "name": "Mental Health",
+    "slug": "mental-health",
+    "number": "06",
+    "excerpt": "Confidential, judgment-free support for stress, anxiety, low mood and sleep, for adults and teens.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Your mental health matters as much as your physical health. Our psychologists and counselors offer a calm, private space to talk about what is on your mind, whether that is stress at work, worry, low mood, grief or trouble sleeping."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Together we agree on goals that matter to you and use evidence-based approaches such as cognitive behavioral therapy, at a pace that feels right."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "In person or online"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Sessions are available at our La Jolla mental health center or by secure video, and you can choose daytime or evening appointments."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Stress and burnout"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Anxiety and panic"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Low mood and depression"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Sleep difficulties"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Grief and life changes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Teen and young adult support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 6,
+    "featured": false,
+    "metaDescription": "Mental health care at Helareo Medical Center: confidential therapy for stress, anxiety, low mood and sleep, in person in La Jolla or by secure video call.",
+    "createdAt": "2026-12-18T12:55:02.957Z",
+    "updatedAt": "2026-12-18T12:55:02.957Z",
+    "publishedAt": "2026-12-18T12:55:02.967Z",
+    "image": {
+      "url": "/cms/svc_mental_health_7c53afb25e.webp",
+      "alternativeText": "Mental Health",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_mental_health_a9b80e33fc.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "id": 14,
+    "documentId": "nttrryb5pmu8ch716qk83kno",
+    "name": "Women's Health",
+    "slug": "womens-health",
+    "number": "07",
+    "excerpt": "Care through every stage of life, from routine screenings and contraception to pregnancy and menopause.",
+    "overview": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Our women's health team supports you through every stage of life. We offer routine screenings, contraception advice, pregnancy care and support through perimenopause and menopause, with time to ask every question you have."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Your OB-GYN works closely with our primary care, mental health and dermatology teams, so related concerns can be looked after in one place."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "children": [
+          {
+            "type": "text",
+            "text": "Pregnancy care, step by step"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "From your first appointment to your postpartum check, you will know what each visit involves and who to call if something does not feel right."
+          }
+        ]
+      }
+    ],
+    "whatWeTreat": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Well-woman exams and Pap tests"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Contraception and family planning"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Pregnancy and postpartum care"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Period problems and pelvic pain"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Perimenopause and menopause"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Breast health and screening referrals"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "order": 7,
+    "featured": false,
+    "metaDescription": "Women's health at Helareo Medical Center: screenings, contraception, pregnancy and postpartum care, and menopause support from experienced OB-GYN doctors.",
+    "createdAt": "2026-12-18T12:55:03.527Z",
+    "updatedAt": "2026-12-18T12:55:03.527Z",
+    "publishedAt": "2026-12-18T12:55:03.535Z",
+    "image": {
+      "url": "/cms/svc_womens_health_328a8f000a.webp",
+      "alternativeText": "Women's Health",
+      "width": 1200,
+      "height": 800
+    },
+    "icon": {
+      "url": "/cms/icon_womens_health_3bd9a58caa.svg",
+      "alternativeText": "",
+      "width": 48,
+      "height": 48
+    }
+  }
+]

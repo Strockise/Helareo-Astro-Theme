@@ -1,0 +1,174 @@
+---
+/**
+ * Site header: logo, desktop menu with dropdowns, phone, booking buttons and the mobile menu.
+ * `transparent` sits on top of a full-bleed hero (white text until scrolled); `base` is the solid bar.
+ */
+import { isCurrent } from '../config/site';
+
+interface Props {
+  variant?: 'base' | 'transparent';
+}
+
+const { variant = 'base' } = Astro.props;
+const v = variant === 'transparent' ? ' w-variant-352cc1ed-7165-7012-18ee-b6eab6925e7e' : '';
+const current = (href: string) => isCurrent(Astro.url.pathname, href);
+---
+
+<header data-wf--navbar--variant={variant} data-wf-component-id="3cd5f6b0-e215-f460-cb56-8ee090fa715e" data-wf-variant-state={variant === 'transparent' ? '352cc1ed-7165-7012-18ee-b6eab6925e7e' : 'base'} class={`section_navbar${v}`}>
+  <div class="container-main">
+    <nav aria-label="Main navigation" class="navbar-wrapper">
+      <a aria-label="Helareo home" href="/" aria-current={current("/") ? 'page' : undefined} class={`navbar-logo-link w-inline-block${current("/") ? ' w--current' : ''}`}><img src="/images/helareo-logo-dark.svg" loading="eager" alt="Helareo" class={`navbar-logo${v}`}><img src="/images/helareo-logo-white.svg" loading="eager" alt="Helareo" class={`navbar-logo-white${v}`}></a>
+      <div class="navbar-menu">
+        <div data-hover="true" data-delay="300" class="navbar-dropdown w-dropdown">
+          <div class={`navbar-dropdown-toggle${v} w-dropdown-toggle`}>
+            <div class="navbar-toggle-text">Home</div><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-dropdown-icon navbar-dropdown-icon">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <nav class="navbar-dropdown-list is-small w-dropdown-list">
+            <div class="navbar-dropdown-card">
+              <a href="/" aria-current={current("/") ? 'page' : undefined} class={`navbar-dropdown-link${current("/") ? ' w--current' : ''}`}>Home V1</a>
+              <a href="/home-v2" aria-current={current("/home-v2") ? 'page' : undefined} class={`navbar-dropdown-link${current("/home-v2") ? ' w--current' : ''}`}>Home V2</a>
+              <a href="/home-v3" aria-current={current("/home-v3") ? 'page' : undefined} class={`navbar-dropdown-link${current("/home-v3") ? ' w--current' : ''}`}>Home V3</a>
+            </div>
+          </nav>
+        </div>
+        <div data-hover="true" data-delay="300" class="navbar-dropdown w-dropdown">
+          <div class={`navbar-dropdown-toggle${v} w-dropdown-toggle`}>
+            <div class="navbar-toggle-text">About</div><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-dropdown-icon navbar-dropdown-icon">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <nav class="navbar-dropdown-list is-small w-dropdown-list">
+            <div class="navbar-dropdown-card">
+              <a href="/about" aria-current={current("/about") ? 'page' : undefined} class={`navbar-dropdown-link${current("/about") ? ' w--current' : ''}`}>About V1</a>
+              <a href="/about-v2" aria-current={current("/about-v2") ? 'page' : undefined} class={`navbar-dropdown-link${current("/about-v2") ? ' w--current' : ''}`}>About V2</a>
+              <a href="/about-v3" aria-current={current("/about-v3") ? 'page' : undefined} class={`navbar-dropdown-link${current("/about-v3") ? ' w--current' : ''}`}>About V3</a>
+            </div>
+          </nav>
+        </div>
+        <a href="/services" aria-current={current("/services") ? 'page' : undefined} class={`navbar-link${v}${current("/services") ? ' w--current' : ''}`}>Services</a>
+        <a href="/doctors" aria-current={current("/doctors") ? 'page' : undefined} class={`navbar-link${v}${current("/doctors") ? ' w--current' : ''}`}>Doctors</a>
+        <div data-hover="true" data-delay="300" class="navbar-dropdown w-dropdown">
+          <div class={`navbar-dropdown-toggle${v} w-dropdown-toggle`}>
+            <div class="navbar-toggle-text">Pages</div><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-dropdown-icon navbar-dropdown-icon">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <nav class="navbar-dropdown-list w-dropdown-list">
+            <div class="navbar-dropdown-card is-pages">
+              <div class="navbar-dropdown-column">
+                <div class="navbar-menu-label is-dropdown">Explore</div>
+                <a href="/blog" aria-current={current("/blog") ? 'page' : undefined} class={`navbar-dropdown-link${current("/blog") ? ' w--current' : ''}`}>Blog</a>
+                <a href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`navbar-dropdown-link${current("/appointment") ? ' w--current' : ''}`}>Appointment</a>
+                <a href="/contact" aria-current={current("/contact") ? 'page' : undefined} class={`navbar-dropdown-link${current("/contact") ? ' w--current' : ''}`}>Contact V1</a>
+                <a href="/contact-v2" aria-current={current("/contact-v2") ? 'page' : undefined} class={`navbar-dropdown-link${current("/contact-v2") ? ' w--current' : ''}`}>Contact V2</a>
+                <a href="/contact-v3" aria-current={current("/contact-v3") ? 'page' : undefined} class={`navbar-dropdown-link${current("/contact-v3") ? ' w--current' : ''}`}>Contact V3</a>
+              </div>
+              <div class="navbar-dropdown-column">
+                <div class="navbar-menu-label is-dropdown">Template</div>
+                <a href="/style-guide" aria-current={current("/style-guide") ? 'page' : undefined} class={`navbar-dropdown-link${current("/style-guide") ? ' w--current' : ''}`}>Style Guide</a>
+                <a href="/licenses" aria-current={current("/licenses") ? 'page' : undefined} class={`navbar-dropdown-link${current("/licenses") ? ' w--current' : ''}`}>Licenses</a>
+                <a href="/instructions" aria-current={current("/instructions") ? 'page' : undefined} class={`navbar-dropdown-link${current("/instructions") ? ' w--current' : ''}`}>Instructions</a>
+                <a href="/changelog" aria-current={current("/changelog") ? 'page' : undefined} class={`navbar-dropdown-link${current("/changelog") ? ' w--current' : ''}`}>Changelog</a>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="navbar-actions">
+        <a aria-label="Call Helareo at +1 (555) 018-2460" href="tel:+15550182460" class={`navbar-phone${v} w-inline-block`}>
+          <div class="navbar-phone-icon-wrap"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-phone-icon navbar-phone-icon">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg></div>
+          <div class="navbar-phone-text">+1 (555) 018-2460</div>
+        </a>
+        <div class={`navbar-button${v}`}>
+          <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71ad&quot;]]]" data-wf--primary-button--variant="base" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="base" href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`primary-button w-inline-block${current("/appointment") ? ' w--current' : ''}`}>
+            <div class="primary-button-mask">
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71ad&quot;]]]" class="primary-button-text">Book appointment</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71ad&quot;]]]" class="primary-button-text-clone">Book appointment</div>
+            </div>
+          </a>
+        </div>
+        <div class={`navbar-button-dark${v}`}>
+          <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71b0&quot;]]]" data-wf--primary-button--variant="base-on-dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="924335dc-04a7-68d7-ef7b-d2bda632afbc" href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`primary-button w-variant-924335dc-04a7-68d7-ef7b-d2bda632afbc w-inline-block${current("/appointment") ? ' w--current' : ''}`}>
+            <div class="primary-button-mask">
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71b0&quot;]]]" class="primary-button-text">Book appointment</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71b0&quot;]]]" class="primary-button-text-clone">Book appointment</div>
+            </div>
+          </a>
+        </div>
+        <div data-hover="false" data-delay="0" class="navbar-mobile-menu w-dropdown">
+          <div aria-label="Open menu" class={`navbar-burger${v} w-dropdown-toggle`}><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-burger-icon navbar-burger-icon">
+              <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg></div>
+          <nav class="navbar-mobile-list w-dropdown-list">
+            <div class="navbar-mobile-panel">
+              <div class="container-main">
+                <div class="navbar-mobile-content">
+                  <div class="navbar-mobile-group">
+                    <div class="navbar-menu-label">Home</div>
+                    <div class="navbar-mobile-links">
+                      <a href="/" aria-current={current("/") ? 'page' : undefined} class={`navbar-mobile-link${current("/") ? ' w--current' : ''}`}>Home V1</a>
+                      <a href="/home-v2" aria-current={current("/home-v2") ? 'page' : undefined} class={`navbar-mobile-link${current("/home-v2") ? ' w--current' : ''}`}>Home V2</a>
+                      <a href="/home-v3" aria-current={current("/home-v3") ? 'page' : undefined} class={`navbar-mobile-link${current("/home-v3") ? ' w--current' : ''}`}>Home V3</a>
+                    </div>
+                  </div>
+                  <div class="navbar-mobile-group">
+                    <div class="navbar-menu-label">About</div>
+                    <div class="navbar-mobile-links">
+                      <a href="/about" aria-current={current("/about") ? 'page' : undefined} class={`navbar-mobile-link${current("/about") ? ' w--current' : ''}`}>About V1</a>
+                      <a href="/about-v2" aria-current={current("/about-v2") ? 'page' : undefined} class={`navbar-mobile-link${current("/about-v2") ? ' w--current' : ''}`}>About V2</a>
+                      <a href="/about-v3" aria-current={current("/about-v3") ? 'page' : undefined} class={`navbar-mobile-link${current("/about-v3") ? ' w--current' : ''}`}>About V3</a>
+                    </div>
+                  </div>
+                  <div class="navbar-mobile-group">
+                    <div class="navbar-menu-label">Care</div>
+                    <div class="navbar-mobile-links">
+                      <a href="/services" aria-current={current("/services") ? 'page' : undefined} class={`navbar-mobile-link${current("/services") ? ' w--current' : ''}`}>Services</a>
+                      <a href="/doctors" aria-current={current("/doctors") ? 'page' : undefined} class={`navbar-mobile-link${current("/doctors") ? ' w--current' : ''}`}>Doctors</a>
+                    </div>
+                  </div>
+                  <div class="navbar-mobile-group">
+                    <div class="navbar-menu-label">Pages</div>
+                    <div class="navbar-mobile-links">
+                      <a href="/blog" aria-current={current("/blog") ? 'page' : undefined} class={`navbar-mobile-link${current("/blog") ? ' w--current' : ''}`}>Blog</a>
+                      <a href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`navbar-mobile-link${current("/appointment") ? ' w--current' : ''}`}>Appointment</a>
+                      <a href="/contact" aria-current={current("/contact") ? 'page' : undefined} class={`navbar-mobile-link${current("/contact") ? ' w--current' : ''}`}>Contact V1</a>
+                      <a href="/contact-v2" aria-current={current("/contact-v2") ? 'page' : undefined} class={`navbar-mobile-link${current("/contact-v2") ? ' w--current' : ''}`}>Contact V2</a>
+                      <a href="/contact-v3" aria-current={current("/contact-v3") ? 'page' : undefined} class={`navbar-mobile-link${current("/contact-v3") ? ' w--current' : ''}`}>Contact V3</a>
+                      <a href="/style-guide" aria-current={current("/style-guide") ? 'page' : undefined} class={`navbar-mobile-link${current("/style-guide") ? ' w--current' : ''}`}>Style Guide</a>
+                      <a href="/licenses" aria-current={current("/licenses") ? 'page' : undefined} class={`navbar-mobile-link${current("/licenses") ? ' w--current' : ''}`}>Licenses</a>
+                      <a href="/instructions" aria-current={current("/instructions") ? 'page' : undefined} class={`navbar-mobile-link${current("/instructions") ? ' w--current' : ''}`}>Instructions</a>
+                      <a href="/changelog" aria-current={current("/changelog") ? 'page' : undefined} class={`navbar-mobile-link${current("/changelog") ? ' w--current' : ''}`}>Changelog</a>
+                    </div>
+                  </div>
+                  <div class="navbar-mobile-bottom">
+                    <a aria-label="Call Helareo at +1 (555) 018-2460" href="tel:+15550182460" class="navbar-mobile-phone w-inline-block">
+                      <div class="navbar-phone-icon-wrap"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="navbar-phone-icon navbar-phone-icon">
+                          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg></div>
+                      <div class="navbar-phone-text">+1 (555) 018-2460</div>
+                    </a>
+                    <div class="navbar-mobile-button">
+                      <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71f4&quot;]]]" data-wf--primary-button--variant="base" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="base" href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`primary-button w-inline-block${current("/appointment") ? ' w--current' : ''}`}>
+                        <div class="primary-button-mask">
+                          <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71f4&quot;]]]" class="primary-button-text">Book appointment</div>
+                          <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71f4&quot;]]]" class="primary-button-text-clone">Book appointment</div>
+                        </div>
+                        <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;b957e6d3-3b9b-0a58-d566-4b03ce5b76ba&quot;,&quot;3cd5f6b0-e215-f460-cb56-8ee090fa71f4&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                            <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                          </svg></div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>

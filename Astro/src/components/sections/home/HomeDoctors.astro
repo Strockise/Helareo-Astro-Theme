@@ -1,0 +1,60 @@
+---
+import { doctorUrl, featuredFirst, getDoctors } from '../../../lib/strapi';
+
+const doctors = await getDoctors();
+const items = featuredFirst(doctors).slice(0, 4);
+---
+
+<section class="section_home-doctors">
+  <div class="section-gap">
+    <div class="container-main">
+      <div data-reveal="up" class="home-doctors-header">
+        <div class="home-doctors-heading">
+          <div class="section-label">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Our team</div>
+          </div>
+          <h2 class="heading-style-2">Meet our specialists</h2>
+          <p class="text-size-regular">Experienced physicians who take the time to listen. Many of our patients have seen the same doctor for more than a decade.</p>
+        </div>
+        <div class="home-doctors-buttons">
+          <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;5bdbce6b-ae5f-9ba6-4e12-671b94bb5221&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/doctors" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+            <div class="primary-button-mask">
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;5bdbce6b-ae5f-9ba6-4e12-671b94bb5221&quot;]]]" class="primary-button-text">All doctors</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;5bdbce6b-ae5f-9ba6-4e12-671b94bb5221&quot;]]]" class="primary-button-text-clone">All doctors</div>
+            </div>
+            <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;5bdbce6b-ae5f-9ba6-4e12-671b94bb5221&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+              </svg></div>
+          </a>
+        </div>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="home-doctors-list w-dyn-items">
+          {items.map((item, i) => (
+            <div role="listitem" class="home-doctors-item w-dyn-item">
+              <div class="home-doctors-card">
+                <a data-img-hover="" href={doctorUrl(item)} class="home-doctors-card-image-link w-inline-block"><img src={item.photo?.url} loading="lazy" alt={item.name} class="home-doctors-card-image">
+                  <div class="home-doctors-card-arrow"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17L17 7M9 7h8v8"></path>
+                    </svg></div>
+                </a>
+                <div class="home-doctors-card-body">
+                  <a href={doctorUrl(item)} class="home-doctors-card-title-link w-inline-block">
+                    <h3 class="home-doctors-card-name">{item.name}</h3>
+                  </a>
+                  <div class="home-doctors-card-role">{item.role}</div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {items.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

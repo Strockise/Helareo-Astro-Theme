@@ -1,0 +1,68 @@
+---
+import { featuredFirst, getServices, serviceUrl } from '../../../lib/strapi';
+
+const services = await getServices();
+const items = featuredFirst(services).slice(0, 3);
+---
+
+<section class="section_home-services">
+  <div class="section-gap">
+    <div class="container-main">
+      <div data-reveal="up" class="section-header is-center is-wide">
+        <div class="section-label">
+          <div class="section-label-dot"></div>
+          <div class="section-label-text">Our services</div>
+        </div>
+        <h2 class="heading-style-2">Specialized care for you and your family</h2>
+        <p class="text-size-regular">Seven departments under one roof, so the clinicians who know your history can coordinate everything from a routine check-up to ongoing specialist care.</p>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="home-services-list w-dyn-items">
+          {items.map((item, i) => (
+            <div role="listitem" class="home-services-item w-dyn-item">
+              <div class="home-services-card">
+                <a data-img-hover="" href={serviceUrl(item)} class="home-services-card-image-link w-inline-block"><img src={item.image?.url} loading="lazy" alt={item.name} class="home-services-card-image">
+                  <div class="home-services-card-number">{item.number}</div>
+                </a>
+                <div class="home-services-card-body">
+                  <a href={serviceUrl(item)} class="home-services-card-title-link w-inline-block">
+                    <h3 class="home-services-card-title">{item.name}</h3>
+                  </a>
+                  <p class="home-services-card-text">{item.excerpt}</p>
+                  <div class="home-services-card-button">
+                    <a data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34734"],["2cc68390-b3bb-7a71-55ee-7b872f047b57_instance-${i}"]]]`} data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/appointment" class="link-button w-inline-block">
+                      <div class="link-button-mask">
+                        <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34736"],["2cc68390-b3bb-7a71-55ee-7b872f047b57_instance-${i}"]]]`} class="link-button-text">Book now</div>
+                        <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34737"],["2cc68390-b3bb-7a71-55ee-7b872f047b57_instance-${i}"]]]`} class="link-button-text-clone">Book now</div>
+                      </div>
+                      <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34738"],["2cc68390-b3bb-7a71-55ee-7b872f047b57_instance-${i}"]]]`} class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                          <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg></div>
+                      <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34739"],["2cc68390-b3bb-7a71-55ee-7b872f047b57_instance-${i}"]]]`} class="link-button-line"></div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {items.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+      <div data-reveal="up" class="home-services-bottom">
+        <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;cd2e3505-7a89-2014-4b15-a716c4f3f10d&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/services" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+          <div class="primary-button-mask">
+            <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;cd2e3505-7a89-2014-4b15-a716c4f3f10d&quot;]]]" class="primary-button-text">View all services</div>
+            <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;cd2e3505-7a89-2014-4b15-a716c4f3f10d&quot;]]]" class="primary-button-text-clone">View all services</div>
+          </div>
+          <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;cd2e3505-7a89-2014-4b15-a716c4f3f10d&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+            </svg></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

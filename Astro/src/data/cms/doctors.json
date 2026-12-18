@@ -1,0 +1,723 @@
+[
+  {
+    "id": 2,
+    "documentId": "kutk2ygnbok5tsx2hn72jhby",
+    "name": "Dr. Samuel Mitchell",
+    "slug": "dr-samuel-mitchell",
+    "role": "Family Physician, Medical Director",
+    "shortBio": "Dr. Mitchell founded Helareo in 2008 and still sees patients three days a week. He believes good care always starts with listening to the patient.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Samuel Mitchell is a board-certified family physician and the founder and medical director of Helareo Medical Center. He opened the first clinic in Downtown San Diego in 2008 with a simple aim: to give families unhurried, coordinated care under one roof."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He looks after patients of all ages, with a special interest in preventive care, healthy aging and managing long-term conditions such as diabetes and high blood pressure. Patients value his calm manner and clear explanations."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Outside the clinic, Samuel mentors young doctors, volunteers at community health fairs and spends weekends hiking the coastal trails with his family."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Medicine, Westmere University School of Medicine"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Residency in Family Medicine, Harborline General Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Board certified in Family Medicine"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Certificate in Healthcare Leadership, Coralview University"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "18 years",
+    "languages": "English, Spanish",
+    "location": "Downtown clinic",
+    "availability": "Mon, Wed, Fri · 8:00 am – 2:00 pm",
+    "order": 1,
+    "featured": true,
+    "metaDescription": "Meet Dr. Samuel Mitchell, family physician and medical director at Helareo Medical Center in Downtown San Diego, with 18 years of preventive and family care.",
+    "createdAt": "2026-12-18T12:55:04.109Z",
+    "updatedAt": "2026-12-18T12:55:04.109Z",
+    "publishedAt": "2026-12-18T12:55:04.120Z",
+    "photo": {
+      "url": "/cms/doc_samuel_mitchell_27fd3c7234.webp",
+      "alternativeText": "Dr. Samuel Mitchell",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 2,
+      "documentId": "gj3c5sunuph24o1y3oy2zk83",
+      "slug": "primary-care",
+      "name": "Primary Care"
+    }
+  },
+  {
+    "id": 4,
+    "documentId": "v9d50xzlxgc56xvgpr57xdt1",
+    "name": "Dr. James Okafor",
+    "slug": "dr-james-okafor",
+    "role": "Cardiologist",
+    "shortBio": "Dr. Okafor leads our heart care team with a focus on prevention, helping patients lower their risk with clear, realistic and achievable plans.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. James Okafor is a board-certified cardiologist who leads the cardiology department at Helareo. He cares for patients with high blood pressure, rhythm problems and heart failure, as well as people who want to understand their risk before problems start."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "James is known for taking time to explain test results with simple diagrams and for building plans that fit real life, from small changes in diet and activity to medication when it is needed."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He writes regularly for the Helareo health journal and hosts a free monthly heart health talk for the local community."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Medicine, Coralview University"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Residency in Internal Medicine, Harborline General Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fellowship in Cardiovascular Disease, Kestrel Heart Institute"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Board certified in Cardiovascular Disease"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "15 years",
+    "languages": "English, French",
+    "location": "Downtown clinic",
+    "availability": "Tue, Thu · 9:00 am – 5:00 pm",
+    "order": 2,
+    "featured": true,
+    "metaDescription": "Meet Dr. James Okafor, cardiologist at Helareo Medical Center, focused on heart disease prevention, blood pressure and rhythm care with clear, realistic plans.",
+    "createdAt": "2026-12-18T12:55:04.713Z",
+    "updatedAt": "2026-12-18T12:55:04.713Z",
+    "publishedAt": "2026-12-18T12:55:04.720Z",
+    "photo": {
+      "url": "/cms/doc_james_okafor_65fea7594c.webp",
+      "alternativeText": "Dr. James Okafor",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 4,
+      "documentId": "y7rfqcsk8d8qzstxowpo9xtx",
+      "slug": "cardiology",
+      "name": "Cardiology"
+    }
+  },
+  {
+    "id": 6,
+    "documentId": "s0z9qe9nb8b98h5vo6hker18",
+    "name": "Dr. Ethan Chen",
+    "slug": "dr-ethan-chen",
+    "role": "Pediatrician",
+    "shortBio": "Dr. Chen cares for children from newborn to 18 and makes every visit feel calm, playful and reassuring for kids and their parents alike.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Ethan Chen is a pediatrician at our North Park clinic, where he looks after babies, children and teenagers. His days include newborn checks, vaccinations, growth reviews and helping families through everyday illnesses."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Ethan has a special interest in childhood asthma and allergies, and in supporting parents with feeding and sleep in the first years. He keeps visits light and playful so children feel at ease."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He is a father of two and knows how much a clear answer and a calm voice can help at 3 am."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Medicine, Westmere University School of Medicine"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Residency in Pediatrics, Brightwater Children's Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Board certified in Pediatrics"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Certificate in Pediatric Asthma and Allergy Care"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "12 years",
+    "languages": "English, Mandarin",
+    "location": "North Park clinic",
+    "availability": "Mon – Thu · 8:30 am – 4:30 pm",
+    "order": 3,
+    "featured": true,
+    "metaDescription": "Meet Dr. Ethan Chen, pediatrician at Helareo's North Park clinic, caring for newborns, children and teens, with a special interest in asthma and allergies.",
+    "createdAt": "2026-12-18T12:55:05.518Z",
+    "updatedAt": "2026-12-18T12:55:05.518Z",
+    "publishedAt": "2026-12-18T12:55:05.532Z",
+    "photo": {
+      "url": "/cms/doc_ethan_chen_2fafd8f826.webp",
+      "alternativeText": "Dr. Ethan Chen",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 6,
+      "documentId": "q749f35lpswoze4kswd1zrn0",
+      "slug": "pediatrics",
+      "name": "Pediatrics"
+    }
+  },
+  {
+    "id": 8,
+    "documentId": "y3wavyixs3olwtxnp0my9us3",
+    "name": "Dr. Daniel Reyes",
+    "slug": "dr-daniel-reyes",
+    "role": "Dentist",
+    "shortBio": "Dr. Reyes offers gentle family dentistry, from check-ups and cleanings to crowns, and is a long-time favorite with nervous patients of all ages.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Daniel Reyes is a general dentist who leads our dental team at the North Park clinic. He provides check-ups, cleanings, fillings, crowns and gum care for adults and children, with a strong focus on prevention."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Daniel is especially good with nervous patients. He explains each step before he starts, keeps appointments relaxed and always agrees on a stop signal you can use at any time."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "When he is not in the clinic, he coaches a youth soccer team and visits local schools to teach children how to care for their teeth."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Dental Surgery, Larkspur School of Dental Medicine"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "General Practice Residency, Harborline General Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Advanced training in Restorative Dentistry"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Certificate in Pediatric Dental Care"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "14 years",
+    "languages": "English, Spanish",
+    "location": "North Park clinic",
+    "availability": "Mon, Tue, Thu · 9:00 am – 6:00 pm",
+    "order": 4,
+    "featured": true,
+    "metaDescription": "Meet Dr. Daniel Reyes, dentist at Helareo's North Park clinic, offering gentle family dentistry, cleanings and crowns, with extra care for nervous patients.",
+    "createdAt": "2026-12-18T12:55:06.097Z",
+    "updatedAt": "2026-12-18T12:55:06.097Z",
+    "publishedAt": "2026-12-18T12:55:06.111Z",
+    "photo": {
+      "url": "/cms/doc_daniel_reyes_59048e7909.webp",
+      "alternativeText": "Dr. Daniel Reyes",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 8,
+      "documentId": "xup6kn5hbslxlyebi3e1lryg",
+      "slug": "dental-care",
+      "name": "Dental Care"
+    }
+  },
+  {
+    "id": 10,
+    "documentId": "kn5kvfu8ge4vtytqutf667xl",
+    "name": "Dr. Arjun Nair",
+    "slug": "dr-arjun-nair",
+    "role": "Dermatologist",
+    "shortBio": "Dr. Nair treats skin, hair and nail conditions of every kind and is passionate about early skin checks and simple daily skincare routines.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Arjun Nair is a board-certified dermatologist at our La Jolla clinic. He treats common conditions such as acne, eczema and psoriasis, as well as hair loss, nail problems and changing moles."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Living and working by the coast, Arjun is passionate about sun safety and early detection. He performs full-body skin checks and helps patients build simple, affordable skincare routines they can keep up."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He enjoys teaching and regularly leads skin health sessions for schools and local sports clubs."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Medicine, Silverpine University"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Residency in Dermatology, Coralview University Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fellowship in Dermatologic Surgery, Bayline Skin Institute"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Board certified in Dermatology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "11 years",
+    "languages": "English, Hindi, Malayalam",
+    "location": "La Jolla clinic",
+    "availability": "Tue, Wed, Fri · 9:00 am – 5:00 pm",
+    "order": 5,
+    "featured": false,
+    "metaDescription": "Meet Dr. Arjun Nair, dermatologist at Helareo's La Jolla clinic, treating acne, eczema, psoriasis and hair loss and offering thorough full-body skin checks.",
+    "createdAt": "2026-12-18T12:55:06.682Z",
+    "updatedAt": "2026-12-18T12:55:06.682Z",
+    "publishedAt": "2026-12-18T12:55:06.693Z",
+    "photo": {
+      "url": "/cms/doc_arjun_nair_e083fe7c2b.webp",
+      "alternativeText": "Dr. Arjun Nair",
+      "width": 960,
+      "height": 1200
+    },
+    "department": {
+      "id": 10,
+      "documentId": "lby7rxqo25u7gna1hzftqvvc",
+      "slug": "dermatology",
+      "name": "Dermatology"
+    }
+  },
+  {
+    "id": 12,
+    "documentId": "l3065eud4jcemrcrwdnnd6tr",
+    "name": "Dr. Henry Brooks",
+    "slug": "dr-henry-brooks",
+    "role": "Clinical Psychologist",
+    "shortBio": "Dr. Brooks helps adults and teens manage stress, anxiety, low mood and sleep problems in a calm, confidential and judgment-free space.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Henry Brooks is a clinical psychologist (PsyD) who leads the mental health center at our La Jolla clinic. He works with adults and teenagers facing stress, anxiety, low mood, grief and sleep difficulties."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Henry uses evidence-based therapies, including cognitive behavioral therapy and acceptance and commitment therapy, and always starts by understanding what matters most to you. Sessions are available in person or by secure video."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He believes asking for help is a strength and works hard to make the first appointment feel easy."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Psychology (PsyD) in Clinical Psychology, Northmere Institute of Psychology"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Predoctoral internship, Harborline General Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Postdoctoral fellowship in Adolescent Mental Health"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Licensed clinical psychologist"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "10 years",
+    "languages": "English",
+    "location": "La Jolla clinic",
+    "availability": "Mon, Wed, Thu · 10:00 am – 7:00 pm",
+    "order": 6,
+    "featured": false,
+    "metaDescription": "Meet Dr. Henry Brooks, clinical psychologist at Helareo's La Jolla mental health center, supporting adults and teens with stress, anxiety, low mood and sleep.",
+    "createdAt": "2026-12-18T12:55:07.287Z",
+    "updatedAt": "2026-12-18T12:55:07.287Z",
+    "publishedAt": "2026-12-18T12:55:07.298Z",
+    "photo": {
+      "url": "/cms/doc_henry_brooks_ec0d4e58b6.webp",
+      "alternativeText": "Dr. Henry Brooks",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 12,
+      "documentId": "qtqpm8wyz1npoe1dhmlvcfp3",
+      "slug": "mental-health",
+      "name": "Mental Health"
+    }
+  },
+  {
+    "id": 14,
+    "documentId": "elsrdvlfuwminad71jehz4a7",
+    "name": "Dr. Lucas Bennett",
+    "slug": "dr-lucas-bennett",
+    "role": "OB-GYN",
+    "shortBio": "Dr. Bennett supports women through every stage of life, from routine screenings and pregnancy care to menopause and the years beyond.",
+    "biography": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Dr. Lucas Bennett is an obstetrician and gynecologist who leads our women's health department. He provides well-woman exams, contraception advice, pregnancy and postpartum care, and support through perimenopause and menopause."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Lucas believes every patient deserves time and honest answers. He explains your options clearly, respects your choices and makes sure you always know who to call between visits."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "He has supported thousands of families through pregnancy and is a strong advocate for better menopause care."
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Doctor of Medicine, Westmere University School of Medicine"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Residency in Obstetrics and Gynecology, Fernhill Women's Hospital"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Board certified in Obstetrics and Gynecology"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Certificate in Menopause Care"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "experience": "16 years",
+    "languages": "English, Portuguese",
+    "location": "Downtown clinic",
+    "availability": "Mon, Tue, Fri · 8:00 am – 4:00 pm",
+    "order": 7,
+    "featured": false,
+    "metaDescription": "Meet Dr. Lucas Bennett, OB-GYN at Helareo Medical Center, offering well-woman exams, pregnancy and postpartum care, and expert support through menopause.",
+    "createdAt": "2026-12-18T12:55:07.849Z",
+    "updatedAt": "2026-12-18T12:55:07.849Z",
+    "publishedAt": "2026-12-18T12:55:07.861Z",
+    "photo": {
+      "url": "/cms/doc_lucas_bennett_57222844ae.webp",
+      "alternativeText": "Dr. Lucas Bennett",
+      "width": 1000,
+      "height": 1250
+    },
+    "department": {
+      "id": 14,
+      "documentId": "nttrryb5pmu8ch716qk83kno",
+      "slug": "womens-health",
+      "name": "Women's Health"
+    }
+  }
+]

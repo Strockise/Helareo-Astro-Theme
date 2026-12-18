@@ -1,0 +1,46 @@
+---
+import { type Service } from '../../../lib/strapi';
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+---
+
+<section class="section_service-detail-hero">
+  <div class="container-main">
+    <div class="service-detail-hero-wrapper">
+      <div class="service-detail-hero-top">
+        <div class="service-detail-hero-content">
+          <nav data-hero="1" aria-label="Breadcrumb" class="service-detail-breadcrumb">
+            <a href="/services" class="service-detail-breadcrumb-link">Services</a>
+            <div aria-hidden="true" class="service-detail-breadcrumb-divider">/</div>
+            <div aria-current="page" class="service-detail-breadcrumb-current">{service.name}</div>
+          </nav>
+          <div data-hero="1" class="section-label">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Department</div>
+            <div class="section-label-text">{service.number}</div>
+          </div>
+          <h1 data-hero="2" class="heading-style-1">{service.name}</h1>
+        </div>
+        <div class="service-detail-hero-aside">
+          <p data-hero="3" class="text-size-large">{service.excerpt}</p>
+          <div data-hero="4" class="service-detail-hero-buttons">
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;e7497438-a310-0f73-cbfc-e59f444f1926&quot;]]]" data-wf--primary-button--variant="base" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="base" href="/appointment" class="primary-button w-inline-block">
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;e7497438-a310-0f73-cbfc-e59f444f1926&quot;]]]" class="primary-button-text">Book this service</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;e7497438-a310-0f73-cbfc-e59f444f1926&quot;]]]" class="primary-button-text-clone">Book this service</div>
+              </div>
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;e7497438-a310-0f73-cbfc-e59f444f1926&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                </svg></div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div data-hero="4" class="service-detail-hero-image-wrapper"><img src={service.image?.url} loading="eager" alt={service.name} class="service-detail-cover-image"></div>
+    </div>
+  </div>
+</section>

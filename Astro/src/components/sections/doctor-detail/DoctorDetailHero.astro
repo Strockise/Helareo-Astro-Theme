@@ -1,0 +1,63 @@
+---
+import { type Doctor } from '../../../lib/strapi';
+
+interface Props {
+  doctor: Doctor;
+}
+
+const { doctor } = Astro.props;
+---
+
+<section class="section_doctor-detail-hero">
+  <div class="container-main">
+    <div class="doctor-detail-hero-wrapper">
+      <div data-hero="4" class="doctor-detail-hero-image-wrapper"><img src={doctor.photo?.url} alt={doctor.name} loading="eager" class="doctor-detail-cover-image"></div>
+      <div class="doctor-detail-hero-content">
+        <div data-hero="1" class="section-label">
+          <div class="section-label-dot"></div>
+          <div class="section-label-text">{doctor.department?.name}</div>
+        </div>
+        <h1 data-hero="2" class="heading-style-1">{doctor.name}</h1>
+        <div data-hero="3" class="doctor-detail-hero-text">
+          <p class="doctor-detail-role">{doctor.role}</p>
+          <p class="text-size-large">{doctor.shortBio}</p>
+        </div>
+        <div data-hero="4" class="doctor-detail-info-list">
+          <div class="doctor-detail-info-item">
+            <div class="doctor-detail-info-label">Experience</div>
+            <div class="doctor-detail-info-value">{doctor.experience}</div>
+          </div>
+          <div class="doctor-detail-info-item">
+            <div class="doctor-detail-info-label">Languages</div>
+            <div class="doctor-detail-info-value">{doctor.languages}</div>
+          </div>
+          <div class="doctor-detail-info-item">
+            <div class="doctor-detail-info-label">Clinic</div>
+            <div class="doctor-detail-info-value">{doctor.location}</div>
+          </div>
+        </div>
+        <div data-hero="4" class="doctor-detail-hero-buttons">
+          <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;e6f92fff-6351-454d-41a0-bf6daafd0bd4&quot;]]]" data-wf--primary-button--variant="base" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="base" href="/appointment" class="primary-button w-inline-block">
+            <div class="primary-button-mask">
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;e6f92fff-6351-454d-41a0-bf6daafd0bd4&quot;]]]" class="primary-button-text">Book an appointment</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;e6f92fff-6351-454d-41a0-bf6daafd0bd4&quot;]]]" class="primary-button-text-clone">Book an appointment</div>
+            </div>
+            <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;e6f92fff-6351-454d-41a0-bf6daafd0bd4&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+              </svg></div>
+          </a>
+          <a data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;],[&quot;150f7a74-2061-d506-97e2-052935ea0848&quot;]]]" data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/doctors" class="link-button w-inline-block">
+            <div class="link-button-mask">
+              <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34736&quot;],[&quot;150f7a74-2061-d506-97e2-052935ea0848&quot;]]]" class="link-button-text">All doctors</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34737&quot;],[&quot;150f7a74-2061-d506-97e2-052935ea0848&quot;]]]" class="link-button-text-clone">All doctors</div>
+            </div>
+            <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34738&quot;],[&quot;150f7a74-2061-d506-97e2-052935ea0848&quot;]]]" class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg></div>
+            <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34739&quot;],[&quot;150f7a74-2061-d506-97e2-052935ea0848&quot;]]]" class="link-button-line"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

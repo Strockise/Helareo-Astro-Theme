@@ -1,0 +1,25 @@
+---
+import { formatDate, type BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+---
+
+<section class="section_blog-detail-hero">
+  <div class="container-main">
+    <div class="blog-detail-hero-content">
+      <div data-hero="1" class="blog-meta">
+        <div class="blog-category">{post.category}</div>
+        <div class="blog-meta-text">{formatDate(post.publishDate)}</div>
+        <div aria-hidden="true" class="blog-meta-dot"></div>
+        <div class="blog-meta-text">{post.readTime}</div>
+      </div>
+      <h1 data-hero="2" class="heading-style-2">{post.title}</h1>
+      <p data-hero="3" class="blog-detail-excerpt">{post.excerpt}</p>
+    </div>
+    <div data-parallax="" data-hero="4" class="blog-detail-image-wrapper"><img src={post.mainImage?.url} loading="eager" alt={post.mainImage?.alternativeText || post.title} class="blog-detail-image"></div>
+  </div>
+</section>

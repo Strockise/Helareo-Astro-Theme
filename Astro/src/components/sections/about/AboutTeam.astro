@@ -1,0 +1,58 @@
+---
+import { doctorUrl, getDoctors } from '../../../lib/strapi';
+
+const doctors = await getDoctors();
+const items = doctors.slice(0, 4);
+---
+
+<section class="section_about-team">
+  <div class="section-gap">
+    <div class="container-main">
+      <div data-reveal="up" class="section-header is-center is-wide">
+        <div class="section-label">
+          <div class="section-label-dot"></div>
+          <div class="section-label-text">Our team</div>
+        </div>
+        <h2 class="heading-style-2">The people behind your care</h2>
+        <p class="text-size-regular">Physicians, nurses and therapists who take the time to know your name, your history and what matters most to you.</p>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="about-team-list w-dyn-items">
+          {items.map((item, i) => (
+            <div role="listitem" class="about-team-item w-dyn-item">
+              <div class="about-team-card">
+                <a data-img-hover="" href={doctorUrl(item)} class="about-team-card-image-link w-inline-block"><img src={item.photo?.url} loading="lazy" alt={item.name} class="about-team-card-image">
+                  <div class="about-team-card-arrow"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17L17 7M9 7h8v8"></path>
+                    </svg></div>
+                </a>
+                <div class="about-team-card-body">
+                  <a href={doctorUrl(item)} class="about-team-card-title-link w-inline-block">
+                    <h3 class="about-team-card-name">{item.name}</h3>
+                  </a>
+                  <div class="about-team-card-role">{item.role}</div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {items.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+      <div data-reveal="up" class="about-team-bottom">
+        <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;523e9819-ba82-ff4e-9cc4-7ac00113438f&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/doctors" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+          <div class="primary-button-mask">
+            <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;523e9819-ba82-ff4e-9cc4-7ac00113438f&quot;]]]" class="primary-button-text">Meet all doctors</div>
+            <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;523e9819-ba82-ff4e-9cc4-7ac00113438f&quot;]]]" class="primary-button-text-clone">Meet all doctors</div>
+          </div>
+          <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;523e9819-ba82-ff4e-9cc4-7ac00113438f&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+            </svg></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

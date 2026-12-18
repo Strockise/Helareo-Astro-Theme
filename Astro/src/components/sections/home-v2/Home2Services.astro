@@ -1,0 +1,65 @@
+---
+import { featuredFirst, getServices, serviceUrl } from '../../../lib/strapi';
+
+const services = await getServices();
+const items = featuredFirst(services).slice(0, 6);
+---
+
+<section class="section_home2-services">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="home2-services-wrapper">
+        <div data-reveal="up" class="home2-services-header">
+          <div class="home2-services-title-block">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">[ Our services ]</div>
+            </div>
+            <h2 class="heading-style-2">Our medical services</h2>
+          </div>
+          <div class="home2-services-summary">
+            <p class="text-size-regular">Seven departments under one roof, so your family doctor, specialists and diagnostics work together on one shared plan for your health.</p>
+            <div class="home2-services-button">
+              <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;92f2ca51-313f-e7e4-e6bb-4448a9ea0c36&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/services" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+                <div class="primary-button-mask">
+                  <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;92f2ca51-313f-e7e4-e6bb-4448a9ea0c36&quot;]]]" class="primary-button-text">All services</div>
+                  <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;92f2ca51-313f-e7e4-e6bb-4448a9ea0c36&quot;]]]" class="primary-button-text-clone">All services</div>
+                </div>
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;92f2ca51-313f-e7e4-e6bb-4448a9ea0c36&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                    <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                  </svg></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="w-dyn-list">
+          <div data-reveal="stagger" role="list" class="home2-services-list w-dyn-items">
+            {items.map((item, i) => (
+              <div role="listitem" class="home2-services-item w-dyn-item">
+                <div class="home2-services-card">
+                  <div class="home2-services-card-top">
+                    <div class="home2-services-icon-wrapper"><img src={item.icon?.url} loading="lazy" alt="" class="home2-services-icon"></div>
+                    <a aria-label={item.name} href={serviceUrl(item)} class="home2-services-arrow w-inline-block"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="home2-services-arrow-icon home2-services-arrow-icon">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></a>
+                  </div>
+                  <div class="home2-services-card-body">
+                    <a href={serviceUrl(item)} class="home2-services-title-link w-inline-block">
+                      <h3 class="home2-services-card-title">{item.name}</h3>
+                    </a>
+                    <p class="home2-services-card-text">{item.excerpt}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {items.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

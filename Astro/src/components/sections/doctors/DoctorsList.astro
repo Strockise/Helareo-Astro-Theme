@@ -1,0 +1,56 @@
+---
+import { doctorUrl, getDoctors } from '../../../lib/strapi';
+
+const doctors = await getDoctors();
+const items = doctors;
+---
+
+<section class="section_doctors-list">
+  <div class="container-main">
+    <div data-reveal="up" class="doctors-list-header">
+      <h2 class="heading-style-2">Doctors who know you <span class="accent-text">by name</span></h2>
+      <p class="doctors-list-summary">Every patient has a named doctor who coordinates their care. Not sure who to see? Call +1 (555) 018-2460 and our team will match you with the right specialist.</p>
+    </div>
+    <div class="w-dyn-list">
+      <div data-reveal="stagger" role="list" class="doctors-list w-dyn-items">
+        {items.map((item, i) => (
+          <div role="listitem" class="doctors-item w-dyn-item">
+            <div class="doctors-card">
+              <a data-img-hover="" href={doctorUrl(item)} class="doctors-card-image-link w-inline-block"><img src={item.photo?.url} loading="lazy" alt={item.name} class="doctors-card-image"></a>
+              <div class="doctors-card-body">
+                <div class="doctors-card-pill">{item.department?.name}</div>
+                <a href={doctorUrl(item)} class="doctors-card-title-link w-inline-block">
+                  <h3 class="doctors-card-name">{item.name}</h3>
+                </a>
+                <p class="doctors-card-role">{item.role}</p>
+                <div class="doctors-card-location"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="doctors-card-location-svg doctors-card-location-svg">
+                    <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path>
+                    <circle cx="12" cy="9.5" r="2.5"></circle>
+                  </svg>
+                  <div class="doctors-card-location-text">{item.location}</div>
+                </div>
+                <div class="doctors-card-button">
+                  <a data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34734"],["50e093a1-c400-5357-1266-86a9a78b19fb_instance-${i}"]]]`} data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href={doctorUrl(item)} class="link-button w-inline-block">
+                    <div class="link-button-mask">
+                      <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34736"],["50e093a1-c400-5357-1266-86a9a78b19fb_instance-${i}"]]]`} class="link-button-text">View profile</div>
+                      <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34737"],["50e093a1-c400-5357-1266-86a9a78b19fb_instance-${i}"]]]`} class="link-button-text-clone">View profile</div>
+                    </div>
+                    <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34738"],["50e093a1-c400-5357-1266-86a9a78b19fb_instance-${i}"]]]`} class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                        <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg></div>
+                    <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34739"],["50e093a1-c400-5357-1266-86a9a78b19fb_instance-${i}"]]]`} class="link-button-line"></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      {items.length === 0 && (
+        <div class="w-dyn-empty">
+          <div>No items found.</div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

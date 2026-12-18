@@ -1,0 +1,70 @@
+---
+import { getServices, serviceUrl } from '../../../lib/strapi';
+
+const services = await getServices();
+const items = services;
+---
+
+<section class="section_services-list">
+  <div class="section-gap">
+    <div class="container-main">
+      <div data-reveal="up" class="services-list-header">
+        <div class="services-list-header-content">
+          <div class="section-label">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Departments</div>
+          </div>
+          <h2 class="heading-style-2">Seven departments, <span class="accent-text">one</span> care team</h2>
+        </div>
+        <div class="services-list-header-aside">
+          <p class="services-list-summary">Every department shares one patient record and one front desk, so a referral to a specialist is a walk down the hall, not a fresh start.</p>
+          <a data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;],[&quot;5ac62f15-e0a8-bb40-2b2d-636ab7e35e4c&quot;]]]" data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/doctors" class="link-button w-inline-block">
+            <div class="link-button-mask">
+              <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34736&quot;],[&quot;5ac62f15-e0a8-bb40-2b2d-636ab7e35e4c&quot;]]]" class="link-button-text">Meet our doctors</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34737&quot;],[&quot;5ac62f15-e0a8-bb40-2b2d-636ab7e35e4c&quot;]]]" class="link-button-text-clone">Meet our doctors</div>
+            </div>
+            <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34738&quot;],[&quot;5ac62f15-e0a8-bb40-2b2d-636ab7e35e4c&quot;]]]" class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg></div>
+            <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34739&quot;],[&quot;5ac62f15-e0a8-bb40-2b2d-636ab7e35e4c&quot;]]]" class="link-button-line"></div>
+          </a>
+        </div>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="services-list w-dyn-items">
+          {items.map((item, i) => (
+            <div role="listitem" class="services-item w-dyn-item">
+              <div class="services-card">
+                <a data-img-hover="" href={serviceUrl(item)} class="services-card-image-link w-inline-block"><img src={item.image?.url} loading="lazy" alt={item.name} class="services-card-image"></a>
+                <div class="services-card-body">
+                  <div class="services-card-number">{item.number}</div>
+                  <a href={serviceUrl(item)} class="services-card-title-link w-inline-block">
+                    <h3 class="services-card-title">{item.name}</h3>
+                  </a>
+                  <p class="services-card-text">{item.excerpt}</p>
+                  <div class="services-card-button">
+                    <a data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34734"],["d025fae5-e720-b631-5fa7-0e26054f3c5f_instance-${i}"]]]`} data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href={serviceUrl(item)} class="link-button w-inline-block">
+                      <div class="link-button-mask">
+                        <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34736"],["d025fae5-e720-b631-5fa7-0e26054f3c5f_instance-${i}"]]]`} class="link-button-text">Learn more</div>
+                        <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34737"],["d025fae5-e720-b631-5fa7-0e26054f3c5f_instance-${i}"]]]`} class="link-button-text-clone">Learn more</div>
+                      </div>
+                      <div data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34738"],["d025fae5-e720-b631-5fa7-0e26054f3c5f_instance-${i}"]]]`} class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                          <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg></div>
+                      <div aria-hidden="true" data-wf-target={`[[["c4f4f43f-638c-ba8a-a5cf-638ed2c34734","c4f4f43f-638c-ba8a-a5cf-638ed2c34739"],["d025fae5-e720-b631-5fa7-0e26054f3c5f_instance-${i}"]]]`} class="link-button-line"></div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {items.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

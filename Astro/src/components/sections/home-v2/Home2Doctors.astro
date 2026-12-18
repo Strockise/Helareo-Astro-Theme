@@ -1,0 +1,65 @@
+---
+import { doctorUrl, featuredFirst, getDoctors } from '../../../lib/strapi';
+
+const doctors = await getDoctors();
+const items = featuredFirst(doctors).slice(0, 3);
+---
+
+<section class="section_home2-doctors">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="home2-doctors-wrapper">
+        <div data-reveal="up" class="home2-doctors-header">
+          <div class="home2-doctors-title-block">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">[ Our doctors ]</div>
+            </div>
+            <h2 class="heading-style-2">Experienced doctors, close to home</h2>
+          </div>
+          <div class="home2-doctors-button">
+            <a data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;],[&quot;a2cfe0b6-38fe-2a4a-d517-56d37e4b491a&quot;]]]" data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/doctors" class="link-button w-inline-block">
+              <div class="link-button-mask">
+                <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34736&quot;],[&quot;a2cfe0b6-38fe-2a4a-d517-56d37e4b491a&quot;]]]" class="link-button-text">Meet all doctors</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34737&quot;],[&quot;a2cfe0b6-38fe-2a4a-d517-56d37e4b491a&quot;]]]" class="link-button-text-clone">Meet all doctors</div>
+              </div>
+              <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34738&quot;],[&quot;a2cfe0b6-38fe-2a4a-d517-56d37e4b491a&quot;]]]" class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                  <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34739&quot;],[&quot;a2cfe0b6-38fe-2a4a-d517-56d37e4b491a&quot;]]]" class="link-button-line"></div>
+            </a>
+          </div>
+        </div>
+        <div class="w-dyn-list">
+          <div data-reveal="stagger" role="list" class="home2-doctors-list w-dyn-items">
+            {items.map((item, i) => (
+              <div role="listitem" class="home2-doctors-item w-dyn-item">
+                <div class="home2-doctors-card">
+                  <a aria-hidden="true" data-img-hover="" tabindex="-1" href={doctorUrl(item)} class="home2-doctors-image-link w-inline-block"><img src={item.photo?.url} loading="lazy" alt={item.name} class="home2-doctors-image"></a>
+                  <div class="home2-doctors-content">
+                    <div class="home2-doctors-role">{item.role}</div>
+                    <a href={doctorUrl(item)} class="home2-doctors-title-link w-inline-block">
+                      <h3 class="home2-doctors-name">{item.name}</h3>
+                    </a>
+                    <p class="home2-doctors-bio">{item.shortBio}</p>
+                    <div class="home2-doctors-location"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true" class="home2-doctors-location-icon home2-doctors-location-icon">
+                        <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                        <circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"></circle>
+                      </svg>
+                      <div class="home2-doctors-location-text">{item.location}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {items.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

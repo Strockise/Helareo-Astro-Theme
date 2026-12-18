@@ -1,0 +1,96 @@
+---
+import { featuredFirst, getServices, serviceUrl } from '../../../lib/strapi';
+
+const services = await getServices();
+const items1 = featuredFirst(services).slice(0, 4);
+const items2 = featuredFirst(services).slice(4, 7);
+---
+
+<section class="section_home3-departments">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="home3-departments-wrapper">
+        <div data-reveal="up" class="home3-departments-header">
+          <div class="section-header">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">Departments</div>
+            </div>
+            <h2 class="heading-style-2">Departments built around your <span class="accent-text">needs</span></h2>
+          </div>
+          <p class="home3-section-text">Seven specialist teams share one patient record, so your care moves smoothly from a first check-up to a specialist follow-up.</p>
+        </div>
+        <div class="home3-departments-lists">
+          <div class="w-dyn-list">
+            <div data-reveal="stagger" role="list" class="home3-departments-list w-dyn-items">
+              {items1.map((item, i) => (
+                <div role="listitem" class="home3-departments-item w-dyn-item">
+                  <div class="home3-departments-card">
+                    <a href={serviceUrl(item)} class="home3-departments-card-top w-inline-block">
+                      <div class="home3-departments-icon-wrapper"><img src={item.icon?.url} loading="lazy" alt={item.name} class="home3-departments-icon"></div>
+                      <div class="home3-departments-arrow"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="home3-icon home3-icon">
+                          <path d="M17 7l-10 10"></path>
+                          <path d="M8 7l9 0l0 9"></path>
+                        </svg></div>
+                    </a>
+                    <div class="home3-departments-card-body">
+                      <a href={serviceUrl(item)} class="home3-departments-title-link w-inline-block">
+                        <h3 class="home3-departments-title">{item.name}</h3>
+                      </a>
+                      <p class="home3-card-text">{item.excerpt}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            {items1.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+          </div>
+          <div class="home3-departments-row">
+            <div class="home3-departments-sublist-wrapper w-dyn-list">
+              <div data-reveal="stagger" role="list" class="home3-departments-sublist w-dyn-items">
+                {items2.map((item, i) => (
+                  <div role="listitem" class="home3-departments-item is-sublist-item w-dyn-item">
+                    <div class="home3-departments-card">
+                      <a href={serviceUrl(item)} class="home3-departments-card-top w-inline-block">
+                        <div class="home3-departments-icon-wrapper"><img src={item.icon?.url} loading="lazy" alt={item.name} class="home3-departments-icon"></div>
+                        <div class="home3-departments-arrow"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="home3-icon home3-icon">
+                            <path d="M17 7l-10 10"></path>
+                            <path d="M8 7l9 0l0 9"></path>
+                          </svg></div>
+                      </a>
+                      <div class="home3-departments-card-body">
+                        <a href={serviceUrl(item)} class="home3-departments-title-link w-inline-block">
+                          <h3 class="home3-departments-title">{item.name}</h3>
+                        </a>
+                        <p class="home3-card-text">{item.excerpt}</p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              {items2.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+            </div>
+            <div data-reveal="up" class="home3-departments-tile">
+              <div class="home3-info-icon"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="home3-icon home3-icon">
+                  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"></path>
+                  <path d="M12 16v.01"></path>
+                  <path d="M12 13a2 2 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483"></path>
+                </svg></div>
+              <h3 class="home3-departments-title">Not sure where to start?</h3>
+              <p class="home3-info-text">Call our care team. A nurse will listen, then point you to the right department and the first free slot.</p>
+              <a href="tel:+15550182460" class="home3-info-phone">+1 (555) 018-2460</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

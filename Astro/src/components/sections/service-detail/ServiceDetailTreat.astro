@@ -1,0 +1,30 @@
+---
+import { type Service } from '../../../lib/strapi';
+import { renderBlocks } from '../../../lib/blocks';
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+---
+
+<section class="section_service-detail-treat">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="service-detail-treat-wrapper">
+        <div data-reveal="up" class="section-header">
+          <div class="section-label">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Conditions</div>
+          </div>
+          <h2 class="heading-style-2">What we treat</h2>
+          <p class="service-detail-section-text">Every plan starts with a conversation. If your concern isn’t listed here, call us and we’ll point you to the right clinician.</p>
+        </div>
+        <div data-reveal="up" class="service-detail-treat-card">
+          <div class="service-detail-treat-rich-text w-richtext" set:html={renderBlocks(service.whatWeTreat)}></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

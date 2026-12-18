@@ -1,0 +1,3859 @@
+{
+  "services": [
+    {
+      "name": "Primary Care",
+      "slug": "primary-care",
+      "number": "01",
+      "excerpt": "Everyday care, check-ups and long-term health planning with a family doctor who knows you and your history.",
+      "image": "svc-primary-care.webp",
+      "icon": "icon-primary-care.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Primary care is your first stop for almost every health question. Our family physicians look after adults and children for routine check-ups, new symptoms, ongoing conditions and the small worries that are easier to talk through in person."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Because you see the same doctor over time, your care builds on what came before. We keep your history, test results and medications in one place, so nothing is missed when you need a referral to one of our specialists."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What to expect at your visit"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most appointments last 20 to 30 minutes. Your doctor will listen first, examine you if needed, explain your options in plain language and agree on a clear next step with you before you leave."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Annual physicals and preventive screenings"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Colds, flu and seasonal infections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "High blood pressure and cholesterol"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Type 2 diabetes management"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Vaccinations for adults and children"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Referrals and care coordination"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 1,
+      "featured": true,
+      "metaDescription": "Primary care at Helareo Medical Center: annual check-ups, everyday illness, chronic conditions and vaccinations with a family doctor who knows your history."
+    },
+    {
+      "name": "Cardiology",
+      "slug": "cardiology",
+      "number": "02",
+      "excerpt": "Heart checks, diagnostics and ongoing care for blood pressure, rhythm problems and heart disease, close to home.",
+      "image": "svc-cardiology.webp",
+      "icon": "icon-cardiology.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our cardiology team helps you understand and look after your heart, whether you have a family history to keep an eye on, new symptoms such as chest discomfort or palpitations, or a long-term condition that needs regular review."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most tests happen on site, including ECGs, echocardiograms and ambulatory blood pressure monitoring, so you get answers faster and make fewer trips between clinics."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Care that continues after the test"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your cardiologist will talk you through every result, agree on a plan that fits your daily life and share updates with your family doctor, so everyone involved in your care is on the same page."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "High blood pressure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Chest pain and shortness of breath"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Palpitations and irregular heartbeat"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "High cholesterol and heart disease risk"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Heart failure follow-up"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cardiac rehabilitation and lifestyle support"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 2,
+      "featured": true,
+      "metaDescription": "Cardiology at Helareo Medical Center: on-site ECG and echo tests, blood pressure and rhythm care, and clear heart health plans from experienced cardiologists."
+    },
+    {
+      "name": "Pediatrics",
+      "slug": "pediatrics",
+      "number": "03",
+      "excerpt": "Gentle, thorough care for babies, children and teens, from newborn checks and vaccines to everyday illness.",
+      "image": "svc-pediatrics.webp",
+      "icon": "icon-pediatrics.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our pediatric clinic is built around children and the parents who look after them. From the first newborn visit to the teenage years, we track growth and development, keep vaccinations on schedule and help with the coughs, rashes and fevers that come with growing up."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Appointments are unhurried and child friendly. We explain things to children at their level and give parents clear, practical advice to take home."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Same-day appointments for sick children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We keep time free every weekday for children who become unwell, so you can usually be seen on the day you call."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Newborn and well-child check-ups"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Childhood vaccinations"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Coughs, colds, ear infections and fevers"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Asthma and allergies"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Growth, feeding and sleep concerns"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "School, sports and camp physicals"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 3,
+      "featured": true,
+      "metaDescription": "Pediatrics at Helareo Medical Center: newborn and well-child checks, vaccines, same-day sick visits and friendly care for babies, children and teenagers."
+    },
+    {
+      "name": "Dental Care",
+      "slug": "dental-care",
+      "number": "04",
+      "excerpt": "Check-ups, cleanings and restorative treatment in a calm setting, for healthy smiles at every age.",
+      "image": "svc-dental.webp",
+      "icon": "icon-dental.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Good oral health supports your overall health. Our dental team offers regular check-ups and professional cleanings alongside fillings, crowns and other restorative treatment, all explained clearly before we begin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you feel nervous about the dentist, tell us. We take extra time, explain each step as we go and agree on a signal you can use to pause whenever you need to."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Dental care for the whole family"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Children and adults can be seen on the same visit, and we will remind you when your next check-up is due."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Routine check-ups and cleanings"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fillings and tooth-colored restorations"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crowns and bridges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Gum care and sensitive teeth"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Teeth whitening"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Children's dental care"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 4,
+      "featured": true,
+      "metaDescription": "Dental care at Helareo Medical Center: check-ups, cleanings, fillings, crowns and gum care for adults and children, in a calm and patient-friendly clinic."
+    },
+    {
+      "name": "Dermatology",
+      "slug": "dermatology",
+      "number": "05",
+      "excerpt": "Expert care for skin, hair and nails, including skin checks, acne, eczema and long-term skin conditions.",
+      "image": "svc-dermatology.webp",
+      "icon": "icon-dermatology.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your skin changes throughout your life, and our dermatologists help you look after it. We diagnose and treat common and complex skin, hair and nail conditions, and offer full-body skin checks to spot changes early."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Treatment plans are practical and tailored to your skin type, your routine and your budget, with clear guidance on what to expect and when."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Skin checks you can rely on"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A yearly skin check takes about 15 minutes. Your dermatologist examines any moles or spots that concern you and records them, so changes are easy to compare over time."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Full-body skin and mole checks"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Acne and rosacea"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Eczema and psoriasis"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Rashes, hives and skin allergies"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Hair loss and scalp conditions"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Nail conditions"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 5,
+      "featured": false,
+      "metaDescription": "Dermatology at Helareo Medical Center: skin and mole checks, acne, eczema, psoriasis and hair care with clear, practical treatment plans for your skin type."
+    },
+    {
+      "name": "Mental Health",
+      "slug": "mental-health",
+      "number": "06",
+      "excerpt": "Confidential, judgment-free support for stress, anxiety, low mood and sleep, for adults and teens.",
+      "image": "svc-mental-health.webp",
+      "icon": "icon-mental-health.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your mental health matters as much as your physical health. Our psychologists and counselors offer a calm, private space to talk about what is on your mind, whether that is stress at work, worry, low mood, grief or trouble sleeping."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Together we agree on goals that matter to you and use evidence-based approaches such as cognitive behavioral therapy, at a pace that feels right."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "In person or online"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sessions are available at our La Jolla mental health center or by secure video, and you can choose daytime or evening appointments."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Stress and burnout"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Anxiety and panic"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Low mood and depression"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sleep difficulties"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Grief and life changes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Teen and young adult support"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 6,
+      "featured": false,
+      "metaDescription": "Mental health care at Helareo Medical Center: confidential therapy for stress, anxiety, low mood and sleep, in person in La Jolla or by secure video call."
+    },
+    {
+      "name": "Women's Health",
+      "slug": "womens-health",
+      "number": "07",
+      "excerpt": "Care through every stage of life, from routine screenings and contraception to pregnancy and menopause.",
+      "image": "svc-womens-health.webp",
+      "icon": "icon-womens-health.svg",
+      "overview": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our women's health team supports you through every stage of life. We offer routine screenings, contraception advice, pregnancy care and support through perimenopause and menopause, with time to ask every question you have."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your OB-GYN works closely with our primary care, mental health and dermatology teams, so related concerns can be looked after in one place."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Pregnancy care, step by step"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "From your first appointment to your postpartum check, you will know what each visit involves and who to call if something does not feel right."
+            }
+          ]
+        }
+      ],
+      "whatWeTreat": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Well-woman exams and Pap tests"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contraception and family planning"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Pregnancy and postpartum care"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Period problems and pelvic pain"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Perimenopause and menopause"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Breast health and screening referrals"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "order": 7,
+      "featured": false,
+      "metaDescription": "Women's health at Helareo Medical Center: screenings, contraception, pregnancy and postpartum care, and menopause support from experienced OB-GYN doctors."
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Samuel Mitchell",
+      "slug": "dr-samuel-mitchell",
+      "role": "Family Physician, Medical Director",
+      "department": "primary-care",
+      "photo": "doc-samuel-mitchell.webp",
+      "shortBio": "Dr. Mitchell founded Helareo in 2008 and still sees patients three days a week. He believes good care always starts with listening to the patient.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Samuel Mitchell is a board-certified family physician and the founder and medical director of Helareo Medical Center. He opened the first clinic in Downtown San Diego in 2008 with a simple aim: to give families unhurried, coordinated care under one roof."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He looks after patients of all ages, with a special interest in preventive care, healthy aging and managing long-term conditions such as diabetes and high blood pressure. Patients value his calm manner and clear explanations."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Outside the clinic, Samuel mentors young doctors, volunteers at community health fairs and spends weekends hiking the coastal trails with his family."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Medicine, Westmere University School of Medicine"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Residency in Family Medicine, Harborline General Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Board certified in Family Medicine"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Certificate in Healthcare Leadership, Coralview University"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "18 years",
+      "languages": "English, Spanish",
+      "location": "Downtown clinic",
+      "availability": "Mon, Wed, Fri · 8:00 am – 2:00 pm",
+      "order": 1,
+      "featured": true,
+      "metaDescription": "Meet Dr. Samuel Mitchell, family physician and medical director at Helareo Medical Center in Downtown San Diego, with 18 years of preventive and family care."
+    },
+    {
+      "name": "Dr. James Okafor",
+      "slug": "dr-james-okafor",
+      "role": "Cardiologist",
+      "department": "cardiology",
+      "photo": "doc-james-okafor.webp",
+      "shortBio": "Dr. Okafor leads our heart care team with a focus on prevention, helping patients lower their risk with clear, realistic and achievable plans.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. James Okafor is a board-certified cardiologist who leads the cardiology department at Helareo. He cares for patients with high blood pressure, rhythm problems and heart failure, as well as people who want to understand their risk before problems start."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "James is known for taking time to explain test results with simple diagrams and for building plans that fit real life, from small changes in diet and activity to medication when it is needed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He writes regularly for the Helareo health journal and hosts a free monthly heart health talk for the local community."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Medicine, Coralview University"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Residency in Internal Medicine, Harborline General Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fellowship in Cardiovascular Disease, Kestrel Heart Institute"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Board certified in Cardiovascular Disease"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "15 years",
+      "languages": "English, French",
+      "location": "Downtown clinic",
+      "availability": "Tue, Thu · 9:00 am – 5:00 pm",
+      "order": 2,
+      "featured": true,
+      "metaDescription": "Meet Dr. James Okafor, cardiologist at Helareo Medical Center, focused on heart disease prevention, blood pressure and rhythm care with clear, realistic plans."
+    },
+    {
+      "name": "Dr. Ethan Chen",
+      "slug": "dr-ethan-chen",
+      "role": "Pediatrician",
+      "department": "pediatrics",
+      "photo": "doc-ethan-chen.webp",
+      "shortBio": "Dr. Chen cares for children from newborn to 18 and makes every visit feel calm, playful and reassuring for kids and their parents alike.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Ethan Chen is a pediatrician at our North Park clinic, where he looks after babies, children and teenagers. His days include newborn checks, vaccinations, growth reviews and helping families through everyday illnesses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Ethan has a special interest in childhood asthma and allergies, and in supporting parents with feeding and sleep in the first years. He keeps visits light and playful so children feel at ease."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He is a father of two and knows how much a clear answer and a calm voice can help at 3 am."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Medicine, Westmere University School of Medicine"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Residency in Pediatrics, Brightwater Children's Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Board certified in Pediatrics"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Certificate in Pediatric Asthma and Allergy Care"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "12 years",
+      "languages": "English, Mandarin",
+      "location": "North Park clinic",
+      "availability": "Mon – Thu · 8:30 am – 4:30 pm",
+      "order": 3,
+      "featured": true,
+      "metaDescription": "Meet Dr. Ethan Chen, pediatrician at Helareo's North Park clinic, caring for newborns, children and teens, with a special interest in asthma and allergies."
+    },
+    {
+      "name": "Dr. Daniel Reyes",
+      "slug": "dr-daniel-reyes",
+      "role": "Dentist",
+      "department": "dental-care",
+      "photo": "doc-daniel-reyes.webp",
+      "shortBio": "Dr. Reyes offers gentle family dentistry, from check-ups and cleanings to crowns, and is a long-time favorite with nervous patients of all ages.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Daniel Reyes is a general dentist who leads our dental team at the North Park clinic. He provides check-ups, cleanings, fillings, crowns and gum care for adults and children, with a strong focus on prevention."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daniel is especially good with nervous patients. He explains each step before he starts, keeps appointments relaxed and always agrees on a stop signal you can use at any time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When he is not in the clinic, he coaches a youth soccer team and visits local schools to teach children how to care for their teeth."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Dental Surgery, Larkspur School of Dental Medicine"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "General Practice Residency, Harborline General Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Advanced training in Restorative Dentistry"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Certificate in Pediatric Dental Care"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "14 years",
+      "languages": "English, Spanish",
+      "location": "North Park clinic",
+      "availability": "Mon, Tue, Thu · 9:00 am – 6:00 pm",
+      "order": 4,
+      "featured": true,
+      "metaDescription": "Meet Dr. Daniel Reyes, dentist at Helareo's North Park clinic, offering gentle family dentistry, cleanings and crowns, with extra care for nervous patients."
+    },
+    {
+      "name": "Dr. Arjun Nair",
+      "slug": "dr-arjun-nair",
+      "role": "Dermatologist",
+      "department": "dermatology",
+      "photo": "doc-arjun-nair.webp",
+      "shortBio": "Dr. Nair treats skin, hair and nail conditions of every kind and is passionate about early skin checks and simple daily skincare routines.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Arjun Nair is a board-certified dermatologist at our La Jolla clinic. He treats common conditions such as acne, eczema and psoriasis, as well as hair loss, nail problems and changing moles."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Living and working by the coast, Arjun is passionate about sun safety and early detection. He performs full-body skin checks and helps patients build simple, affordable skincare routines they can keep up."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He enjoys teaching and regularly leads skin health sessions for schools and local sports clubs."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Medicine, Silverpine University"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Residency in Dermatology, Coralview University Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fellowship in Dermatologic Surgery, Bayline Skin Institute"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Board certified in Dermatology"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "11 years",
+      "languages": "English, Hindi, Malayalam",
+      "location": "La Jolla clinic",
+      "availability": "Tue, Wed, Fri · 9:00 am – 5:00 pm",
+      "order": 5,
+      "featured": false,
+      "metaDescription": "Meet Dr. Arjun Nair, dermatologist at Helareo's La Jolla clinic, treating acne, eczema, psoriasis and hair loss and offering thorough full-body skin checks."
+    },
+    {
+      "name": "Dr. Henry Brooks",
+      "slug": "dr-henry-brooks",
+      "role": "Clinical Psychologist",
+      "department": "mental-health",
+      "photo": "doc-henry-brooks.webp",
+      "shortBio": "Dr. Brooks helps adults and teens manage stress, anxiety, low mood and sleep problems in a calm, confidential and judgment-free space.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Henry Brooks is a clinical psychologist (PsyD) who leads the mental health center at our La Jolla clinic. He works with adults and teenagers facing stress, anxiety, low mood, grief and sleep difficulties."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Henry uses evidence-based therapies, including cognitive behavioral therapy and acceptance and commitment therapy, and always starts by understanding what matters most to you. Sessions are available in person or by secure video."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He believes asking for help is a strength and works hard to make the first appointment feel easy."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Psychology (PsyD) in Clinical Psychology, Northmere Institute of Psychology"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Predoctoral internship, Harborline General Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Postdoctoral fellowship in Adolescent Mental Health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Licensed clinical psychologist"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "10 years",
+      "languages": "English",
+      "location": "La Jolla clinic",
+      "availability": "Mon, Wed, Thu · 10:00 am – 7:00 pm",
+      "order": 6,
+      "featured": false,
+      "metaDescription": "Meet Dr. Henry Brooks, clinical psychologist at Helareo's La Jolla mental health center, supporting adults and teens with stress, anxiety, low mood and sleep."
+    },
+    {
+      "name": "Dr. Lucas Bennett",
+      "slug": "dr-lucas-bennett",
+      "role": "OB-GYN",
+      "department": "womens-health",
+      "photo": "doc-lucas-bennett.webp",
+      "shortBio": "Dr. Bennett supports women through every stage of life, from routine screenings and pregnancy care to menopause and the years beyond.",
+      "biography": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Dr. Lucas Bennett is an obstetrician and gynecologist who leads our women's health department. He provides well-woman exams, contraception advice, pregnancy and postpartum care, and support through perimenopause and menopause."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Lucas believes every patient deserves time and honest answers. He explains your options clearly, respects your choices and makes sure you always know who to call between visits."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "He has supported thousands of families through pregnancy and is a strong advocate for better menopause care."
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Doctor of Medicine, Westmere University School of Medicine"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Residency in Obstetrics and Gynecology, Fernhill Women's Hospital"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Board certified in Obstetrics and Gynecology"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Certificate in Menopause Care"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "experience": "16 years",
+      "languages": "English, Portuguese",
+      "location": "Downtown clinic",
+      "availability": "Mon, Tue, Fri · 8:00 am – 4:00 pm",
+      "order": 7,
+      "featured": false,
+      "metaDescription": "Meet Dr. Lucas Bennett, OB-GYN at Helareo Medical Center, offering well-woman exams, pregnancy and postpartum care, and expert support through menopause."
+    }
+  ],
+  "blog-posts": [
+    {
+      "title": "10 simple swaps for a heart-healthy diet",
+      "slug": "10-simple-swaps-for-a-heart-healthy-diet",
+      "excerpt": "Small, steady changes beat strict diets. Here are ten easy food swaps that support healthy blood pressure and cholesterol, starting this week.",
+      "mainImage": "blog-nutrition.webp",
+      "publishDate": "2026-12-08",
+      "category": "Nutrition",
+      "readTime": "6 min read",
+      "author": "dr-james-okafor",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You do not need a complete diet overhaul to look after your heart. For most people, small swaps made consistently do more good than a strict plan that lasts two weeks. The ideas below are simple, affordable and easy to fit into a busy week. Pick two or three to start with, and add more once they feel like habits."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why small changes add up"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Heart health is shaped by many things, including genetics, activity, sleep, stress and smoking. Food is one of the factors you can change every day. Eating patterns rich in vegetables, fruit, whole grains, legumes, nuts and fish, and lower in salt, added sugar and highly processed foods, are linked with healthier blood pressure and cholesterol levels over time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The key word is pattern. One takeout meal will not undo your progress, and one salad will not fix everything. What matters is what you eat most of the time."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "10 swaps to try this month"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "White bread for whole grain.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Whole-grain bread, oats and brown rice contain more fiber, which helps keep you full and supports healthy cholesterol."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Butter for olive oil.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Cook with olive or canola oil instead of butter or lard to cut down on saturated fat."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Salty snacks for unsalted nuts.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " A small handful of unsalted nuts gives you healthy fats and protein without the extra sodium."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Processed meat for beans or lentils.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Try a bean chili or lentil soup once or twice a week in place of bacon, sausages or deli meat."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sugary drinks for water or sparkling water.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Add a slice of lemon, cucumber or a few berries if plain water feels boring."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Table salt for herbs and spices.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Garlic, lemon, black pepper, paprika and fresh herbs add flavor without raising your salt intake."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Red meat for oily fish.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Aim for fish such as salmon, sardines or mackerel around twice a week."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sweetened yogurt for plain yogurt.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Top plain yogurt with fruit and a sprinkle of oats for natural sweetness."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Chips for crunchy vegetables.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Carrot, bell pepper and cucumber sticks with hummus make an easy afternoon snack."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Large portions for a smarter plate.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Fill half your plate with vegetables, a quarter with protein and a quarter with whole grains."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Reading food labels without the stress"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Labels can feel overwhelming, so focus on three numbers: sodium, saturated fat and added sugar. Compare two similar products and choose the one that is lower in all three. Over a few weeks, your taste buds adjust and lower-salt foods start to taste normal."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Watch out for hidden salt"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most of the salt we eat is already in food before it reaches the table. Bread, breakfast cereals, sauces, soups, frozen meals and processed meats are common sources. Cooking more meals from simple ingredients is one of the easiest ways to take control."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "The best heart-healthy diet is the one you can enjoy and keep up. Start with the swaps that feel easiest, not the ones that feel most impressive. — Dr. James Okafor"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Making it work for your family"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Changes are easier to stick to when the whole household is involved. A few ideas that help:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Plan three or four main meals at the start of the week and shop with a list."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cook a double batch of soup or stew and freeze portions for busy evenings."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Keep a bowl of fruit on the counter and pre-cut vegetables in the fridge."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Let children choose a new vegetable to try each week."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "When to get a heart check"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Food is only part of the picture. If you have a family history of heart disease, high blood pressure, high cholesterol or diabetes, or if you smoke, a regular check-up helps you understand your risk and track it over time. Symptoms such as chest pain, breathlessness, palpitations or dizziness should always be checked promptly."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you are thinking about changing your diet, especially if you take medication or live with a long-term condition, talk to your doctor first. They can help you set goals that are safe and realistic for you."
+            }
+          ]
+        }
+      ],
+      "featured": true,
+      "metaDescription": "Ten easy food swaps for a healthier heart, from whole grains to herbs instead of salt, plus tips on labels and family meals from cardiologist Dr. James Okafor.",
+      "mainImageAlt": "Two glasses of green smoothie with fresh basil leaves on a wooden table"
+    },
+    {
+      "title": "Managing everyday stress: a practical guide",
+      "slug": "managing-everyday-stress-a-practical-guide",
+      "excerpt": "Stress is part of life, but it doesn't have to run it. Five practical habits to help you feel calmer, sleep better and know when to ask for help.",
+      "mainImage": "blog-heart.webp",
+      "publishDate": "2026-11-20",
+      "category": "Mental Health",
+      "readTime": "5 min read",
+      "author": "dr-henry-brooks",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Stress is a normal part of life. A deadline, a difficult conversation or a busy week with the kids can all set it off. In small doses, stress can even help you focus. But when it builds up day after day, it can affect your sleep, your mood, your relationships and your physical health. The good news is that simple, practical steps can make a real difference."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What stress does to your body"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you feel under pressure, your body releases hormones such as adrenaline and cortisol. Your heart beats faster, your breathing quickens and your muscles tense, ready to respond. This is useful in a short burst, but if it stays switched on for long periods you may notice:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Trouble falling or staying asleep"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Headaches, jaw clenching or tight shoulders"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feeling irritable, tearful or overwhelmed"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Changes in appetite or digestion"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Difficulty concentrating or making decisions"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Noticing these signs early gives you a chance to act before stress becomes exhausting."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Five practical ways to manage stress"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "1. Name what is going on"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Write down what is worrying you, then sort each item into two groups: things you can influence and things you cannot. Put your energy into the first list and practice letting the second one go."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "2. Breathe slowly on purpose"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Slow breathing tells your nervous system that you are safe. Try breathing in through your nose for a count of four, then out through your mouth for a count of six. Repeat for two to three minutes, several times a day."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "3. Move your body"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Regular physical activity is one of the most reliable ways to ease stress. It does not need to be intense. A brisk 20-minute walk, a short stretch at your desk or dancing in the kitchen all count."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "4. Protect your sleep"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Stress and poor sleep feed each other. Keep a regular bedtime, put screens away an hour before bed and keep your bedroom cool, dark and quiet."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "5. Stay connected"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Talking to someone you trust can make a problem feel smaller. A phone call, a walk with a friend or a shared meal is time well spent, even on busy days."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "You don't have to wait until you're overwhelmed to ask for support. Small changes made early are often the easiest to keep. — Dr. Henry Brooks"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "A simple daily reset"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you only have ten minutes, try this routine at the end of the day:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Write down three things that went well, however small."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Note one thing you will do tomorrow to make the day easier."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Spend two minutes on slow breathing."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Charge your phone outside the bedroom."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "When stress becomes something more"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sometimes stress turns into anxiety or low mood that does not lift. It may be time to reach out if you feel worried or down most days for two weeks or more, if you are avoiding people or activities you used to enjoy, or if you are using alcohol or other substances to cope. Talking therapies such as cognitive behavioral therapy can help you understand your patterns and learn new ways to respond."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you ever have thoughts of harming yourself, contact emergency services or a crisis line right away."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Everyone experiences stress differently, and there is no single right way to manage it. If stress is affecting your daily life, talk to your doctor or one of our psychologists. A conversation is often the most helpful first step."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "Evidence-based ways to manage everyday stress, from slow breathing to better sleep, plus signs it may be time to talk to someone. By Dr. Henry Brooks.",
+      "mainImageAlt": "Runner jogging on a mountain road at sunrise"
+    },
+    {
+      "title": "Your child's check-up schedule, explained",
+      "slug": "your-childs-check-up-schedule-explained",
+      "excerpt": "From newborn visits to teen check-ups, here is what happens at each well-child appointment and how to get the most out of every visit.",
+      "mainImage": "blog-kids.webp",
+      "publishDate": "2026-11-03",
+      "category": "Family Care",
+      "readTime": "5 min read",
+      "author": "dr-ethan-chen",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Regular check-ups are one of the best ways to support your child's health as they grow. Even when your child seems perfectly well, these visits give your pediatrician a chance to track growth and development, keep vaccinations on schedule and answer the questions that come up along the way. Here is what to expect at each stage, from the first weeks to the teenage years."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why well-child visits matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Children change quickly, especially in the first two years. Well-child visits help spot small concerns early, when they are often easier to address. They also build a relationship between your family and your pediatrician, so your child feels comfortable and you always know who to call."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "A typical check-up schedule"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Exact timing can vary, and your pediatrician may suggest extra visits, but most children are seen at these ages:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Newborn:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " within the first week after birth"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Infancy:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " around 1, 2, 4, 6, 9 and 12 months"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Toddler years:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " around 15, 18, 24 and 30 months"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Age 3 and up:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " once a year, through the teenage years"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What happens at each visit"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Babies and toddlers"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your pediatrician will measure weight, length and head size, check feeding and sleep, and look at milestones such as smiling, rolling, sitting, walking and first words. Many routine childhood vaccinations are given during these early visits."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Preschool and school-age children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Visits include height and weight, blood pressure, vision and hearing checks, and a conversation about eating, activity, sleep, screen time and how your child is doing at school. It is a good time to ask about behavior, friendships or anything else on your mind."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Teenagers"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As children get older, we offer some time to talk privately with your teen. This helps them learn to take charge of their own health and gives them a safe space to ask questions about growth, mood, relationships and staying safe."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "There's no such thing as a silly question at a check-up. If something is on your mind, it's worth asking. — Dr. Ethan Chen"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "How to prepare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A little preparation helps you get the most from each appointment:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bring your child's vaccination record and any medicines they take."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Write down your questions in advance, so you don't forget them in the moment."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Note any changes in sleep, appetite, mood or behavior."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "For younger children, bring a favorite toy or book to help them settle."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Talk to your child about the visit beforehand, in simple and positive words."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Vaccinations: staying on track"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vaccines protect children from serious illnesses, and timing matters. If your child has missed a dose, don't worry. Your pediatrician can create a catch-up plan. Mild side effects such as a sore arm or a low fever are common and usually pass within a day or two."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Between check-ups"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You don't need to wait for the next scheduled visit if something worries you. Call your clinic if your child has a high or long-lasting fever, trouble breathing, signs of dehydration or an unusual rash, or if you simply have a feeling that something is not right. You know your child best."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every child grows at their own pace, and schedules can differ for children with ongoing health needs. Talk to your pediatrician about the plan that is right for your family."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "What happens at each well-child visit from newborn to teen, how to prepare, and why vaccines and check-ups matter. A guide from pediatrician Dr. Ethan Chen.",
+      "mainImageAlt": "Smiling young boy in glasses and a white shirt"
+    },
+    {
+      "title": "How much sleep do you really need?",
+      "slug": "how-much-sleep-do-you-really-need",
+      "excerpt": "Sleep needs change with age. Find out how much rest you really need, the signs you are running short, and seven habits for better nights.",
+      "mainImage": "blog-sleep.webp",
+      "publishDate": "2026-10-16",
+      "category": "Wellness",
+      "readTime": "5 min read",
+      "author": "dr-samuel-mitchell",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sleep is as important to your health as food and exercise, yet it is often the first thing we cut when life gets busy. Good sleep supports your mood, memory, immune system, heart health and energy levels. So how much do you actually need, and what can you do if you are not getting enough?"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recommended sleep by age"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sleep needs change throughout life. As a general guide, sleep experts recommend:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Babies (4 to 12 months):",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 12 to 16 hours, including naps"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Toddlers (1 to 2 years):",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 11 to 14 hours, including naps"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Children (3 to 5 years):",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 10 to 13 hours, including naps"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Children (6 to 12 years):",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 9 to 12 hours"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Teenagers (13 to 18 years):",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 8 to 10 hours"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Adults:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " 7 hours or more"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "These ranges are averages. Some people feel their best at the lower end, others need more. The best sign that you are getting enough is how you feel during the day."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Signs you are not getting enough"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You may need more or better sleep if you:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Rely on caffeine to get through the morning or afternoon"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel sleepy when driving, reading or watching TV"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Find it hard to concentrate or remember things"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel irritable or low more often than usual"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sleep much longer on weekends than on weekdays"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why quality matters as much as quantity"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Eight hours in bed is not the same as eight hours of restful sleep. During the night, your brain moves through several cycles of light, deep and dream sleep. Waking often, snoring heavily or going to bed at very different times can interrupt these cycles, leaving you tired even after a long night."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Common sleep disruptors"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Caffeine late in the day, alcohol, heavy meals close to bedtime, bright screens, a warm or noisy bedroom and an irregular schedule are some of the most common reasons for poor sleep. Stress and worry play a big part too."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "A regular wake-up time is one of the most powerful sleep habits there is. Your body loves routine. — Dr. Samuel Mitchell"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Seven habits for better sleep"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Wake up at the same time every day, including weekends."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Get outside in daylight for at least a few minutes each morning."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Avoid caffeine after early afternoon."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Keep alcohol to a minimum, especially in the evening."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Create a wind-down routine, such as reading, a warm shower or gentle stretching."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Keep your bedroom cool, dark and quiet, and use it mainly for sleep."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "If you can't sleep after about 20 minutes, get up and do something calm until you feel sleepy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What about naps?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A short nap of 20 to 30 minutes in the early afternoon can boost alertness without affecting your nighttime sleep. Longer or later naps can make it harder to fall asleep at night, so keep them short if you have trouble sleeping."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "When to talk to a doctor"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Occasional poor nights are normal. But if you regularly struggle to fall or stay asleep, wake up feeling unrefreshed, or a partner notices loud snoring or pauses in your breathing, it is worth getting checked. Conditions such as insomnia and sleep apnea are common, and there are effective ways to manage them."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If tiredness is affecting your work, mood or safety, talk to your doctor. Together you can look at what might be getting in the way of good sleep and find a plan that suits you."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "How much sleep you need at every age, signs you are not getting enough, and seven simple habits for better rest. Practical advice from Dr. Samuel Mitchell.",
+      "mainImageAlt": "Calm bedroom with soft mint and pink bedding in morning light"
+    },
+    {
+      "title": "Sun, skin and you: protecting your skin all year",
+      "slug": "sun-skin-and-you-protecting-your-skin-all-year",
+      "excerpt": "Southern California sun shines all year. Learn how to protect your skin in every season and how to check your moles with the ABCDE guide.",
+      "mainImage": "blog-skin.webp",
+      "publishDate": "2026-09-29",
+      "category": "Wellness",
+      "readTime": "6 min read",
+      "author": "dr-arjun-nair",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Living in sunny Southern California is one of life's great pleasures, but it also means our skin is exposed to ultraviolet (UV) light almost every day of the year. UV exposure is a major cause of sunburn, early skin aging and skin cancer. The good news is that a few simple habits can protect your skin in every season."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why sun protection matters all year"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "UV rays reach your skin on cloudy days, in winter and even through car windows. There are two main types to know about. UVB rays are the main cause of sunburn, while UVA rays reach deeper into the skin and contribute to wrinkles and dark spots. Both play a part in skin cancer risk."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your everyday sun-safe routine"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Use a broad-spectrum sunscreen.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Choose SPF 30 or higher that protects against both UVA and UVB."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Apply enough.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Most adults need about a shot glass worth of sunscreen to cover the body, plus a generous amount for the face, neck and ears."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reapply every two hours",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": ", and after swimming, sweating or towel drying."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Seek shade",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " when the sun is strongest, usually between 10 am and 4 pm."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cover up",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " with a wide-brimmed hat, sunglasses with UV protection and lightweight long sleeves."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sunscreen works best as part of a routine, not a one-off. Keep it next to your toothbrush and it soon becomes a habit. — Dr. Arjun Nair"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Protecting your skin through the seasons"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Spring and summer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Longer days mean more time outdoors. Plan beach trips and sports for the early morning or late afternoon, pack water-resistant sunscreen and remember the areas that are easy to miss, such as the tops of your feet, the backs of your knees and your scalp."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Fall and winter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Cooler weather can dry out your skin, so pair your sunscreen with a gentle moisturizer. UV levels are lower, but daily protection for your face and hands still matters, especially if you spend time outdoors or in the mountains."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Children and sun safety"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Children's skin is delicate, and sunburns in childhood can raise the risk of skin cancer later in life. Keep babies under six months out of direct sun as much as possible, dress children in sun-protective clothing and hats, and make sunscreen part of the morning routine before school and outdoor play."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Know your skin: the monthly self-check"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Checking your own skin once a month helps you notice changes early. Use a full-length mirror and a hand mirror, and look over your whole body, including your scalp, palms, soles and between your toes. When looking at moles, the ABCDE guide is a helpful reminder:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Asymmetry:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " one half looks different from the other"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Border:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " the edges are irregular, blurred or jagged"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Color:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " more than one shade, or uneven color"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Diameter:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " larger than about 6 mm, the size of a pencil eraser"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Evolving:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " any change in size, shape, color or feel"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Also look out for a sore that does not heal, a new spot that looks different from your other moles, or anything that bleeds, itches or crusts."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What about vitamin D?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your body makes vitamin D from sunlight, and many people worry that sunscreen will leave them short. For most people, everyday incidental sun exposure and a balanced diet are enough. If you are concerned, your doctor can check your levels with a simple blood test."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you notice a new or changing spot, or simply want peace of mind, talk to your doctor or book a skin check with our dermatology team. Early checks make a real difference."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "Daily sun protection tips for every season, sun safety for kids and how to check moles with the ABCDE guide. Skin advice from dermatologist Dr. Arjun Nair.",
+      "mainImageAlt": "Sunscreen bottles, wooden combs and sunglasses on a beach towel in the sand"
+    },
+    {
+      "title": "Why an annual check-up matters at every age",
+      "slug": "why-an-annual-check-up-matters-at-every-age",
+      "excerpt": "Many conditions develop quietly. Here is what an annual check-up includes at every age, and the heart health numbers worth knowing.",
+      "mainImage": "blog-checkup.webp",
+      "publishDate": "2026-09-10",
+      "category": "Heart Health",
+      "readTime": "6 min read",
+      "author": "dr-samuel-mitchell",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "It is easy to put off a check-up when you feel well. But an annual visit with your family doctor is one of the simplest ways to protect your health over the long term. Many common conditions, including high blood pressure, high cholesterol and type 2 diabetes, develop quietly with few or no symptoms. A yearly check-up helps catch changes early, when they are often easier to manage."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What happens at an annual check-up?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Every visit is tailored to you, but most annual check-ups include:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A review of your medical history, family history and any medications"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Blood pressure, heart rate, weight and height"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A physical examination"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Recommended blood tests, such as cholesterol and blood sugar"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A check that your vaccinations and screenings are up to date"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Time to talk about sleep, stress, diet, activity and anything else on your mind"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Check-ups through the decades"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "In your 20s and 30s"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This is the time to build healthy habits and set a baseline. Your doctor will check your blood pressure, talk about mental health, sexual health and contraception if relevant, and make sure your vaccinations are current. It is also a good moment to share your family history."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "In your 40s and 50s"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The risk of heart disease, diabetes and some cancers begins to rise. Your doctor may recommend regular cholesterol and blood sugar tests and talk to you about screenings such as mammograms or colorectal cancer screening, depending on your age and risk."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "In your 60s and beyond"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Check-ups focus on staying strong, independent and well. Expect conversations about bone health, balance, hearing, vision, memory and managing any long-term conditions, along with the vaccines recommended for older adults."
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "An annual check-up isn't about finding something wrong. It's about understanding where you are today, so we can plan for the years ahead together. — Dr. Samuel Mitchell"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your heart health numbers"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your annual visit is a good time to learn and track a few key numbers that say a lot about your heart:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Blood pressure.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " High blood pressure often has no symptoms and is one of the main risk factors for heart disease and stroke."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cholesterol.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your doctor will look at LDL, HDL and triglycerides to understand your overall risk."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Blood sugar.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " A simple test can show whether you are at risk of developing diabetes."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Weight and waist size.",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " These give useful context alongside your other results."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Knowing your numbers, and how they change from year to year, helps you and your doctor make decisions together."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "How to prepare for your visit"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bring a list of your medications, vitamins and supplements."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Write down any symptoms, even if they seem minor."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Check with relatives about your family health history."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ask whether you need to fast before any blood tests."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Note two or three questions you would like answered."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Making it a habit"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Pick a month that is easy to remember, such as your birthday month, and book your check-up at the same time each year. Many patients find it helpful to schedule the next visit before they leave."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your health needs are unique, and the right tests depend on your age, history and risk factors. Talk to your doctor about what your annual check-up should include."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "What an annual check-up includes, which tests matter in your 20s to 60s and beyond, and how to know your heart health numbers. Advice from Dr. Samuel Mitchell.",
+      "mainImageAlt": "Doctor showing a patient his heart readings on a monitor during a check-up"
+    },
+    {
+      "title": "Simple daily habits for healthy teeth and gums",
+      "slug": "simple-daily-habits-for-healthy-teeth-and-gums",
+      "excerpt": "Healthy teeth start at home. Learn how to brush and floss the right way, which foods protect your smile and when to book a dental check-up.",
+      "mainImage": "blog-dental.webp",
+      "publishDate": "2026-08-18",
+      "category": "Family Care",
+      "readTime": "6 min read",
+      "author": "dr-daniel-reyes",
+      "body": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A healthy smile does more than look good. Strong teeth and gums make it easier to eat, speak and feel confident, and good oral health is linked with your overall health too. The good news is that most dental problems can be prevented with a few minutes of care each day. Here are the habits that make the biggest difference."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Brush twice a day, the right way"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Brushing removes plaque, the sticky film of bacteria that builds up on your teeth and leads to cavities and gum disease. Brush in the morning and before bed, for two minutes each time, using a fluoride toothpaste."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Technique matters more than force"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hold a soft-bristled brush at a slight angle to your gumline and use gentle, short strokes. Clean the outer, inner and chewing surfaces of every tooth, then brush your tongue to freshen your breath. Pressing hard does not clean better. It can wear down enamel and irritate your gums."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Replace your toothbrush or brush head every three to four months, or sooner if the bristles look frayed."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "An electric toothbrush can make it easier to brush well, but a manual brush works just as well with good technique."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Spit out the extra toothpaste when you finish. Skipping a big rinse with water lets the fluoride keep working a little longer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clean between your teeth every day"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your toothbrush cannot reach the tight spaces between your teeth, where food and plaque collect. Clean between your teeth once a day with floss, a water flosser or small interdental brushes. The best tool is the one you will actually use. If your gums bleed a little when you start, keep going gently. Bleeding often settles within a week or two as your gums get healthier."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Food and drinks that protect your smile"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "What you eat and drink, and how often, plays a big part in your dental health. Every time you have something sugary, the bacteria in your mouth produce acid that attacks your enamel for around 20 minutes afterward."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Limit sugary snacks and drinks",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": ", especially between meals. If you have a treat, enjoy it with a meal."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drink water",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " throughout the day. Tap water with fluoride gives your teeth extra protection."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Go easy on acidic drinks",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " such as soda, sports drinks and juice, which can soften enamel over time."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Choose tooth-friendly snacks",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " such as cheese, plain yogurt, nuts and crunchy vegetables."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Chew sugar-free gum",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " after meals to boost saliva, your mouth's natural defense."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "children": [
+            {
+              "type": "text",
+              "text": "Most of the work happens at home. Two minutes of brushing twice a day and a minute of flossing will do more for your teeth than any treatment I can offer. — Dr. Daniel Reyes"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Helping children build good habits"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Healthy habits are easiest to learn young. Start cleaning your baby's gums with a soft, damp cloth before the first tooth appears, and book their first dental visit by their first birthday."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Use a smear of fluoride toothpaste the size of a grain of rice for children under 3, and a pea-sized amount from age 3."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Help with brushing until your child can do it well on their own, usually around age 7 or 8."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Make it fun with a timer, a favorite song or a sticker chart."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Avoid putting babies to bed with a bottle of milk or juice."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Brush together, so children can copy what you do."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Signs of gum disease to watch for"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Gum disease often starts quietly and is usually painless in its early stages. See your dentist if you notice:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Gums that bleed when you brush or floss"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Red, swollen or tender gums"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bad breath or a bad taste that does not go away"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Gums that pull away from your teeth"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Teeth that feel loose or newly sensitive"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Caught early, gum inflammation can often be reversed with a professional cleaning and better daily care."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why regular dental visits matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Even with excellent habits at home, regular check-ups are important. A professional cleaning removes hardened plaque, called tartar, that brushing cannot remove, and your dentist can spot cavities, gum problems and other changes early, when treatment is simpler. Most people benefit from a visit every six months, though your dentist may suggest a different schedule based on your needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If it has been a while since your last appointment, or if you feel nervous about visiting the dentist, you are not alone. Talk to your dentist about any worries. Together you can make a plan that keeps your teeth and gums healthy for life."
+            }
+          ]
+        }
+      ],
+      "featured": false,
+      "metaDescription": "How to brush and floss the right way, which foods protect your teeth, and the signs of gum disease to watch for. Practical advice from dentist Dr. Daniel Reyes.",
+      "mainImageAlt": "Hands holding a light blue toothbrush topped with white toothpaste"
+    }
+  ]
+}

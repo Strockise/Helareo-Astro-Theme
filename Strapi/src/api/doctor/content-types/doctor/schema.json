@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "doctors",
+  "info": {
+    "singularName": "doctor",
+    "pluralName": "doctors",
+    "displayName": "Doctor",
+    "description": "Doctor profiles: team sections, /doctors listing and /doctor/[slug] pages. Doctors also author blog posts."
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "role": {
+      "type": "string"
+    },
+    "department": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::service.service",
+      "inversedBy": "doctors"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "shortBio": {
+      "type": "text"
+    },
+    "biography": {
+      "type": "blocks"
+    },
+    "education": {
+      "type": "blocks"
+    },
+    "experience": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "availability": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "blogPosts": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog-post.blog-post",
+      "mappedBy": "author"
+    }
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {}
+}

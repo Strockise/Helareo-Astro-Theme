@@ -1,0 +1,44 @@
+---
+import { blogUrl, formatDate, type BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  posts: BlogPost[];
+}
+
+const { posts } = Astro.props;
+---
+
+<section class="section_blog-detail-related">
+  <div class="container-main">
+    <div data-reveal="up" class="blog-list-header">
+      <h2 class="heading-style-3">More from the health journal</h2>
+      <p class="blog-list-intro">Keep reading with practical guidance from our doctors on everyday health and wellbeing.</p>
+    </div>
+    <div class="w-dyn-list">
+      <div data-reveal="stagger" role="list" class="blog-list w-dyn-items">
+        {posts.map((item, i) => (
+          <div role="listitem" class="blog-item w-dyn-item">
+            <div class="blog-card">
+              <a data-img-hover="" href={blogUrl(item)} class="blog-card-image-link w-inline-block"><img src={item.mainImage?.url} loading="lazy" alt={item.title} class="blog-card-image"></a>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <div class="blog-category">{item.category}</div>
+                  <div class="blog-meta-text">{formatDate(item.publishDate)}</div>
+                </div>
+                <a href={blogUrl(item)} class="blog-card-title-link w-inline-block">
+                  <h3 class="blog-card-title">{item.title}</h3>
+                </a>
+                <p class="blog-card-excerpt">{item.excerpt}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      {posts.length === 0 && (
+        <div class="w-dyn-empty">
+          <div>No items found.</div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

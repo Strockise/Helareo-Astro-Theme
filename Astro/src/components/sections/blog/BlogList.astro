@@ -1,0 +1,41 @@
+---
+import { blogUrl, formatDate, getBlogPosts } from '../../../lib/strapi';
+
+const posts = await getBlogPosts();
+const items = posts.filter((post) => !post.featured);
+---
+
+<section class="section_blog-list">
+  <div class="container-main">
+    <div data-reveal="up" class="blog-list-header">
+      <h2 class="heading-style-3">Latest articles</h2>
+      <p class="blog-list-intro">Fresh guidance from our specialists, from simple diet swaps to knowing when your child is due for a check-up.</p>
+    </div>
+    <div class="w-dyn-list">
+      <div data-reveal="stagger" role="list" class="blog-list w-dyn-items">
+        {items.map((item, i) => (
+          <div role="listitem" class="blog-item w-dyn-item">
+            <div class="blog-card">
+              <a data-img-hover="" href={blogUrl(item)} class="blog-card-image-link w-inline-block"><img src={item.mainImage?.url} loading="lazy" alt={item.title} class="blog-card-image"></a>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <div class="blog-category">{item.category}</div>
+                  <div class="blog-meta-text">{formatDate(item.publishDate)}</div>
+                </div>
+                <a href={blogUrl(item)} class="blog-card-title-link w-inline-block">
+                  <h3 class="blog-card-title">{item.title}</h3>
+                </a>
+                <p class="blog-card-excerpt">{item.excerpt}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      {items.length === 0 && (
+        <div class="w-dyn-empty">
+          <div>No items found.</div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,102 @@
+---
+import { featuredFirst, getServices, serviceUrl } from '../../../lib/strapi';
+
+const services = await getServices();
+const items = featuredFirst(services).slice(0, 4);
+---
+
+<section class="section_home-hero">
+  <div class="home-hero-media"><img src="/images/home1-hero.webp" loading="eager" sizes="100vw" srcset="/images/home1-hero-p-500.webp 500w, /images/home1-hero-p-800.webp 800w, /images/home1-hero-p-1080.webp 1080w, /images/home1-hero-p-1600.webp 1600w, /images/home1-hero.webp 2000w" alt="Doctor talking with a patient across a desk in a bright clinic room" class="home-hero-image">
+    <div class="home-hero-overlay"></div>
+  </div>
+  <div class="home-hero-main">
+    <div class="container-main">
+      <div class="home-hero-layout">
+        <div class="home-hero-content">
+          <div data-hero="1" class="section-label is-dark">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Trusted care since 2008</div>
+          </div>
+          <h1 data-hero="2" class="heading-style-1 text-color-white">Compassionate care for <span class="accent-text">every stage of life</span></h1>
+          <div data-hero="3" class="home-hero-summary">
+            <p class="text-size-large text-color-white">From first check-ups to specialist treatment, our doctors take the time to listen, explain every option and plan your care with you, at three welcoming San Diego clinics.</p>
+          </div>
+          <div data-hero="4" class="home-hero-buttons">
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;80baefd9-f117-7826-6a6b-0c13d0e31445&quot;]]]" data-wf--primary-button--variant="base-on-dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="924335dc-04a7-68d7-ef7b-d2bda632afbc" href="/appointment" class="primary-button w-variant-924335dc-04a7-68d7-ef7b-d2bda632afbc w-inline-block">
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;80baefd9-f117-7826-6a6b-0c13d0e31445&quot;]]]" class="primary-button-text">Book appointment</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;80baefd9-f117-7826-6a6b-0c13d0e31445&quot;]]]" class="primary-button-text-clone">Book appointment</div>
+              </div>
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;80baefd9-f117-7826-6a6b-0c13d0e31445&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                </svg></div>
+            </a>
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;9ac74107-b108-b952-369c-49e5b8a2f0fe&quot;]]]" data-wf--primary-button--variant="white" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="cb9db558-d1f6-0a74-e074-a33192c02083" href="/services" class="primary-button w-variant-cb9db558-d1f6-0a74-e074-a33192c02083 w-inline-block">
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;9ac74107-b108-b952-369c-49e5b8a2f0fe&quot;]]]" class="primary-button-text">Explore services</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;9ac74107-b108-b952-369c-49e5b8a2f0fe&quot;]]]" class="primary-button-text-clone">Explore services</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div data-hero="4" class="home-hero-care">
+          <div class="home-hero-care-top">
+            <div class="home-hero-care-title">How can we help today?</div>
+            <p class="home-hero-care-text">Pick a service to meet the right doctor.</p>
+          </div>
+          <div class="w-dyn-list">
+            <div role="list" class="home-hero-care-list w-dyn-items">
+              {items.map((item, i) => (
+                <div role="listitem" class="w-dyn-item">
+                  <a href={serviceUrl(item)} class="home-hero-care-link w-inline-block">
+                    <div class="home-hero-care-icon"><img src={item.icon?.url} loading="lazy" alt="" class="home-hero-care-icon-image"></div>
+                    <div class="home-hero-care-info">
+                      <div class="home-hero-care-name">{item.name}</div>
+                      <div class="home-hero-care-meta">{item.excerpt}</div>
+                    </div><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="home-hero-care-arrow">
+                      <path d="M7 17 17 7M8 7h9v9"></path>
+                    </svg>
+                  </a>
+                </div>
+              ))}
+            </div>
+            {items.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-hero="4" class="home-hero-bar">
+    <div class="container-main">
+      <div class="home-hero-bar-list">
+        <div class="home-hero-bar-item"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" class="home-hero-bar-icon">
+            <path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z"></path>
+          </svg>
+          <div class="home-hero-bar-text">4.9 rating from 2,400+ reviews</div>
+        </div>
+        <div class="home-hero-bar-item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="home-hero-bar-icon">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+          <div class="home-hero-bar-text">Open six days a week</div>
+        </div>
+        <div class="home-hero-bar-item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="home-hero-bar-icon">
+            <rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect>
+            <path d="M3.5 10h17M8 3v4M16 3v4"></path>
+          </svg>
+          <div class="home-hero-bar-text">Same-week appointments</div>
+        </div>
+        <div class="home-hero-bar-item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="home-hero-bar-icon">
+            <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path>
+            <circle cx="12" cy="9.5" r="2.5"></circle>
+          </svg>
+          <div class="home-hero-bar-text">3 clinics across San Diego</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

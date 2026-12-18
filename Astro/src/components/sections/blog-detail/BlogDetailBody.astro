@@ -1,0 +1,38 @@
+---
+import { type BlogPost } from '../../../lib/strapi';
+import { renderBlocks } from '../../../lib/blocks';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+---
+
+<section class="section_blog-detail-body">
+  <div class="container-main">
+    <div class="blog-detail-body-wrapper">
+      <div class="blog-detail-rich-text w-richtext" set:html={renderBlocks(post.body)}></div>
+      <div data-reveal="up" class="blog-detail-author">
+        <div class="blog-detail-author-image-wrapper"><img src={post.author?.photo?.url} loading="lazy" alt={post.author?.name} class="blog-detail-author-image"></div>
+        <div class="blog-detail-author-info">
+          <div class="blog-detail-author-label">Written by</div>
+          <div class="blog-detail-author-name">{post.author?.name}</div>
+          <div class="blog-detail-author-role">{post.author?.role}</div>
+        </div>
+      </div>
+      <div class="blog-detail-back">
+        <a data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;],[&quot;29d0290a-337a-242b-d4bb-82c469df92a4&quot;]]]" data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/blog" class="link-button w-inline-block">
+          <div class="link-button-mask">
+            <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34736&quot;],[&quot;29d0290a-337a-242b-d4bb-82c469df92a4&quot;]]]" class="link-button-text">Back to blog</div>
+            <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34737&quot;],[&quot;29d0290a-337a-242b-d4bb-82c469df92a4&quot;]]]" class="link-button-text-clone">Back to blog</div>
+          </div>
+          <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34738&quot;],[&quot;29d0290a-337a-242b-d4bb-82c469df92a4&quot;]]]" class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+              <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg></div>
+          <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34739&quot;],[&quot;29d0290a-337a-242b-d4bb-82c469df92a4&quot;]]]" class="link-button-line"></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

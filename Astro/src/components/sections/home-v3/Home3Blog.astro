@@ -1,0 +1,63 @@
+---
+import { blogUrl, formatDate, getBlogPosts } from '../../../lib/strapi';
+
+const posts = await getBlogPosts();
+const items = posts.slice(0, 3);
+---
+
+<section class="section_home3-blog">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="home3-blog-wrapper">
+        <div data-reveal="up" class="home3-blog-header">
+          <div class="section-header">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">Health journal</div>
+            </div>
+            <h2 class="heading-style-2">Latest health <span class="accent-text">news</span></h2>
+          </div>
+          <div class="home3-blog-buttons">
+            <a data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;],[&quot;a0ed0acc-3176-9d1d-9849-05b89f62cf8b&quot;]]]" data-wf--link-button--variant="base" data-wf-component-id="c4f4f43f-638c-ba8a-a5cf-638ed2c34734" data-wf-variant-state="base" href="/blog" class="link-button w-inline-block">
+              <div class="link-button-mask">
+                <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34736&quot;],[&quot;a0ed0acc-3176-9d1d-9849-05b89f62cf8b&quot;]]]" class="link-button-text">Read all articles</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34737&quot;],[&quot;a0ed0acc-3176-9d1d-9849-05b89f62cf8b&quot;]]]" class="link-button-text-clone">Read all articles</div>
+              </div>
+              <div data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34738&quot;],[&quot;a0ed0acc-3176-9d1d-9849-05b89f62cf8b&quot;]]]" class="link-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" fill="none" aria-hidden="true" focusable="false">
+                  <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34734&quot;,&quot;c4f4f43f-638c-ba8a-a5cf-638ed2c34739&quot;],[&quot;a0ed0acc-3176-9d1d-9849-05b89f62cf8b&quot;]]]" class="link-button-line"></div>
+            </a>
+          </div>
+        </div>
+        <div class="w-dyn-list">
+          <div data-reveal="stagger" role="list" class="home3-blog-list w-dyn-items">
+            {items.map((item, i) => (
+              <div role="listitem" class="home3-blog-item w-dyn-item">
+                <div class="home3-blog-row">
+                  <a data-img-hover="" href={blogUrl(item)} class="home3-blog-image-link w-inline-block"><img src={item.mainImage?.url} loading="lazy" alt={item.title} class="home3-blog-image"></a>
+                  <div class="home3-blog-content">
+                    <div class="home3-blog-meta">
+                      <div class="home3-blog-category">{item.category}</div>
+                      <div class="home3-blog-dot"></div>
+                      <div class="home3-blog-date">{formatDate(item.publishDate)}</div>
+                    </div>
+                    <a href={blogUrl(item)} class="home3-blog-title-link w-inline-block">
+                      <h3 class="home3-blog-title">{item.title}</h3>
+                    </a>
+                    <p class="home3-card-text">{item.excerpt}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {items.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

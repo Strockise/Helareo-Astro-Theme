@@ -1,0 +1,53 @@
+---
+/** Closing call-to-action band (dark image background, booking button). */
+import { isCurrent } from '../../config/site';
+
+interface Props {
+  heading?: string;
+  text?: string;
+  /** Label of the booking button. */
+  buttonText?: string;
+}
+
+const {
+  heading = "Care that supports you at every stage of life",
+  text = "From first check-ups to specialist care, our team is here when you need us. Book online in minutes and choose a time that suits you.",
+  buttonText = "Book appointment",
+} = Astro.props;
+const current = (href: string) => isCurrent(Astro.url.pathname, href);
+---
+
+<section class="section_cta">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="cta-panel">
+        <div data-parallax="" class="cta-bg-wrapper"><img src="/images/cta-bg.webp" loading="lazy" alt="Doctor talking with a patient during a consultation" sizes="(max-width: 479px) 92vw, (max-width: 767px) 94vw, (max-width: 991px) 97vw, (max-width: 1279px) 960px, (max-width: 1439px) 1152px, 1280px" srcset="/images/cta-bg-p-500.webp 500w, /images/cta-bg-p-800.webp 800w, /images/cta-bg-p-1080.webp 1080w, /images/cta-bg-p-1600.webp 1600w, /images/cta-bg.webp 2000w" class="cta-bg-image"></div>
+        <div class="cta-overlay"></div>
+        <div data-reveal="up" class="cta-content">
+          <div class="section-label is-dark">
+            <div class="section-label-dot"></div>
+            <div class="section-label-text">Book a visit</div>
+          </div>
+          <h2 class="heading-style-2 text-color-white">{heading}</h2>
+          <div class="text-size-large text-color-white-muted">{text}</div>
+          <div class="cta-button-wrapper">
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;1ec76593-28ea-48bb-ef28-2658c47052b6&quot;,&quot;2ddb7c62-ea7d-4615-44cf-a1a0756a19ee&quot;]]]" data-wf--primary-button--variant="base-on-dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="924335dc-04a7-68d7-ef7b-d2bda632afbc" href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`primary-button w-variant-924335dc-04a7-68d7-ef7b-d2bda632afbc w-inline-block${current("/appointment") ? ' w--current' : ''}`}>
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;1ec76593-28ea-48bb-ef28-2658c47052b6&quot;,&quot;2ddb7c62-ea7d-4615-44cf-a1a0756a19ee&quot;]]]" class="primary-button-text">{buttonText}</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;1ec76593-28ea-48bb-ef28-2658c47052b6&quot;,&quot;2ddb7c62-ea7d-4615-44cf-a1a0756a19ee&quot;]]]" class="primary-button-text-clone">{buttonText}</div>
+              </div>
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;1ec76593-28ea-48bb-ef28-2658c47052b6&quot;,&quot;2ddb7c62-ea7d-4615-44cf-a1a0756a19ee&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                </svg></div>
+            </a>
+          </div>
+          <div class="cta-trust"><svg viewbox="0 0 24 24" aria-hidden="true" class="cta-trust-icon cta-trust-icon">
+              <path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95L12 2.5z"></path>
+            </svg>
+            <div>4.9 rating · 2,400+ reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

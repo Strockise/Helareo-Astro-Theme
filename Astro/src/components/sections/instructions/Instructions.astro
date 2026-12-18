@@ -1,0 +1,468 @@
+---
+---
+
+<section class="section_instructions">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="instructions-layout">
+        <nav aria-label="On this page" class="instructions-nav">
+          <div class="instructions-nav-title">On this page</div>
+          <a href="#getting-started" class="instructions-nav-link">
+            Getting started
+          </a>
+          <a href="#fonts" class="instructions-nav-link">
+            Fonts
+          </a>
+          <a href="#variables" class="instructions-nav-link">
+            Variables
+          </a>
+          <a href="#components" class="instructions-nav-link">
+            Components
+          </a>
+          <a href="#cms" class="instructions-nav-link">
+            CMS collections
+          </a>
+          <a href="#forms" class="instructions-nav-link">
+            Forms
+          </a>
+          <a href="#images" class="instructions-nav-link">
+            Images
+          </a>
+          <a href="#svg-icons" class="instructions-nav-link">
+            SVG icons
+          </a>
+          <a href="#interactions" class="instructions-nav-link">
+            Interactions
+          </a>
+          <a href="#gsap-animations" class="instructions-nav-link">
+            GSAP animations
+          </a>
+          <a href="#smooth-scroll" class="instructions-nav-link">
+            Smooth scroll
+          </a>
+        </nav>
+        <div class="instructions-content">
+          <div id="getting-started" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Getting started</h2>
+            <p class="text-size-regular">
+              Helareo is an Astro theme with a Strapi backend. The design is driven by CSS variables, the shared parts are Astro components
+              and services, doctors and blog posts live in three Strapi collections. This page explains how each part works, so you can
+              rebrand the theme, replace the demo content and keep every page consistent.
+            </p>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">
+                Run npm install and npm run dev in the Astro folder. The site works straight away from the content snapshot in
+                src/data/cms.
+              </li>
+              <li class="utility-list-item">Recolor the theme by editing the color palette variables in src/styles/helareo.css.</li>
+              <li class="utility-list-item">Edit the Navbar, Footer and CTA components once; every page updates.</li>
+              <li class="utility-list-item">
+                Start the Strapi folder and replace the demo content in its three collections: Services, Doctors and Blog Posts.
+              </li>
+              <li class="utility-list-item">
+                Swap the demo photos and logos in public/images for your own and update their alt text.
+              </li>
+              <li class="utility-list-item">
+                Before you launch, review the Licenses page, set your site details in src/config/site.ts and remove any pages or sections
+                you do not need.
+              </li>
+            </ol>
+          </div>
+          <div id="fonts" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Fonts</h2>
+            <p class="text-size-regular">
+              Helareo uses two free Google Fonts, both released under the SIL Open Font License: Instrument Sans for body text, navigation
+              and buttons, and Instrument Serif for headings and accent words.
+            </p>
+            <p class="text-size-regular">The fonts are loaded in src/layouts/BaseLayout.astro. To change them:</p>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Open src/layouts/BaseLayout.astro and find the WebFont.load call in the head.</li>
+              <li class="utility-list-item">
+                Replace the family names and weights with the Google Fonts you want, for example Inter:400,500,600.
+              </li>
+              <li class="utility-list-item">
+                Open src/styles/helareo.css and update the font family variables at the top of the file to match.
+              </li>
+              <li class="utility-list-item">Save both files; the dev server reloads the page.</li>
+            </ol>
+            <p class="text-size-regular">
+              Every text style reads its font from the font family variables (body, heading and accent font family). Change a variable
+              value once and headings, paragraphs and buttons all follow.
+            </p>
+          </div>
+          <div id="variables" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Variables</h2>
+            <p class="text-size-regular">
+              Every color, spacing value, radius and type size is a CSS custom property, declared in the :root block at the top of
+              src/styles/helareo.css. They come in four groups:
+            </p>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Sizes</strong>: spacers (Spacer 5XSM to Spacer 5XL), corner radii, container widths and
+                label padding.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Color Palette</strong>: the raw brand colors in light-to-dark steps, such as Primary,
+                Accent and Gray.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Color Picker</strong>: colors by role, such as Heading Text Color, Body Text Color, BG
+                Color Dark and Border Color Main. Each one points to a Color Palette step.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Typography</strong>: font families, font sizes (H1 to H6 and the paragraph sizes),
+                weights, line heights and letter spacing.
+              </li>
+            </ul>
+            <h3 class="heading-style-6">How to recolor the theme</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Open src/styles/helareo.css and find the variables that start with --_color-palette.</li>
+              <li class="utility-list-item">
+                Change the primary and accent steps to your brand colors. Keep light steps light and dark steps dark, so text contrast stays
+                readable.
+              </li>
+              <li class="utility-list-item">
+                Every --_color-picker variable that points to those steps updates, and so does every element that uses them.
+              </li>
+              <li class="utility-list-item">
+                To change a single role, for example the dark section background, edit --_color-picker---background-color--bg-color-dark
+                and point it to another palette step.
+              </li>
+            </ol>
+            <h3 class="heading-style-6">Typography on each breakpoint</h3>
+            <p class="text-size-regular">
+              The typography variables are set again on the page-wrapper class inside each media query (991px, 767px and 479px), so
+              headings and paragraphs scale down on tablet and mobile automatically. To change a size for one device, edit the value in
+              that breakpoint&#x27;s page-wrapper rule.
+            </p>
+          </div>
+          <div id="components" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Components</h2>
+            <p class="text-size-regular">
+              Repeated parts of the site are Astro components, so a change you make once appears on every page. Find them in
+              src/components; each page section lives in src/components/sections.
+            </p>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Navbar</strong>: on every page. The layout&#x27;s navbar prop switches between base and
+                transparent, the version for heroes that sit behind the navbar. The current page link is highlighted automatically.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Footer</strong>: links, contact details, the newsletter form and the social icons,
+                edited once for the whole site.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Primary Button</strong>: variants Base, Dark, White, Outline Light and Base On Dark,
+                set by the variant class on the button. Pick the variant that stands out against the section behind it.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Link Button</strong>: a text link with an arrow, with Base and White variants.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">CTA</strong>: the closing call to action, with heading, text and buttonText props.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">FAQ</strong>: the accordion. Each FAQ item opens and closes with its own interaction.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Testimonials</strong>: a slider with arrows and dots. Edit the quote, name and photo
+                inside each slide.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Partner Logos</strong>: the scrolling logo strip. Replace the logos in both logo groups
+                so the loop stays seamless.
+              </li>
+            </ul>
+            <h3 class="heading-style-6">How to change component props</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Open the page in src/pages that uses the component.</li>
+              <li class="utility-list-item">
+                Edit the props on the component tag, for example the heading and text of &lt;Cta /&gt;. Use root-relative links such as
+                /contact for pages on this site.
+              </li>
+              <li class="utility-list-item">Prop changes affect only that instance.</li>
+              <li class="utility-list-item">
+                To change the design of every instance, edit the component file itself in src/components.
+              </li>
+            </ol>
+          </div>
+          <div id="cms" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">CMS collections</h2>
+            <p class="text-size-regular">
+              Services, doctors and blog articles come from three Strapi collections. Each one has its own dynamic route (service, doctor
+              and blog), so every published entry gets a detail page automatically at build time.
+            </p>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Services</strong>: Name, Slug, Number, Excerpt, Image, Icon, Overview, What we treat,
+                Order, Featured and Meta description.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Doctors</strong>: Name, Slug, Role, Department (a relation to Services), Photo, Short
+                bio, Biography, Education, Experience, Languages, Location, Availability, Featured, Order and Meta description.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Blog Posts</strong>: Title, Slug, Excerpt, Main image, Publish date, Category, Read time,
+                Author (a relation to Doctors), Body, Featured and Meta description.
+              </li>
+            </ul>
+            <h3 class="heading-style-6">How to add or edit an entry</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Open the Strapi admin panel, go to Content Manager and choose a collection.</li>
+              <li class="utility-list-item">Click Create new entry, or select an existing entry to edit it.</li>
+              <li class="utility-list-item">
+                Fill in every required field, add the images with alternative text and write a meta description of 150 to 160 characters.
+              </li>
+              <li class="utility-list-item">
+                Publish the entry, then rebuild the site (or run npm run sync to refresh the content snapshot). It appears in every list
+                that shows that collection.
+              </li>
+            </ol>
+            <p class="text-size-regular">
+              Order sets the position of an entry in lists sorted by order, and Featured controls which entries appear in the homepage
+              highlights. Card images and card titles link to the entry&#x27;s own detail page through its slug, so new entries are linked
+              automatically.
+            </p>
+          </div>
+          <div id="forms" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Forms</h2>
+            <p class="text-size-regular">
+              The appointment form, the contact forms and the footer newsletter form keep their success and error messages. Out of the box
+              they run in demo mode: submitting shows the success message without sending data anywhere.
+            </p>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">
+                To collect submissions, add an action attribute with your form endpoint (for example Formspree, Basin or your own API) to
+                the form tag.
+              </li>
+              <li class="utility-list-item">
+                The form then posts its fields to that URL and shows the success message when the endpoint answers with a 2xx status, or
+                the error message otherwise.
+              </li>
+              <li class="utility-list-item">
+                The success and error messages sit right after each form, in the w-form-done and w-form-fail blocks; edit their text there.
+              </li>
+              <li class="utility-list-item">
+                To add a field, copy an existing input with its label, give it a clear name and choose the right type, such as email for
+                email addresses.
+              </li>
+            </ol>
+            <p class="instructions-callout">
+              Keep each form inside its w-form wrapper and keep the submit input. The form script in src/scripts/forms.ts looks for that
+              structure to send the data and show the messages.
+            </p>
+          </div>
+          <div id="images" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Images</h2>
+            <p class="text-size-regular">
+              The demo photos are AI-generated images from Lummi, used under the Lummi free license, which allows personal and commercial
+              use. Every photo and its source is listed on the Licenses page.
+            </p>
+            <h3 class="heading-style-6">How to swap an image</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Put your file in public/images, or replace an existing file with one of the same name.</li>
+              <li class="utility-list-item">Update the src of the img tag in the section component that shows it.</li>
+              <li class="utility-list-item">
+                Write alt text that describes the image. If an image is only decorative, give it an empty alt=&quot;&quot; instead.
+              </li>
+              <li class="utility-list-item">
+                For services, doctors and blog posts, change the image on the Strapi entry, not in the component.
+              </li>
+            </ol>
+            <p class="instructions-callout">
+              Use WebP or compressed JPG files and keep each one under about 150 KB where you can. Images below the first screen load
+              lazily.
+            </p>
+          </div>
+          <div id="svg-icons" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">SVG icons</h2>
+            <p class="text-size-regular">
+              The arrows in buttons, the contact icons and the social icons are inline SVG code. Their fill or stroke is set to
+              currentColor, so each icon takes the text color of its parent: change the text color of a button or link, or hover it, and the
+              icon changes with it. Service icons are SVG files uploaded to each Strapi service.
+            </p>
+            <h3 class="heading-style-6">How to replace an icon</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">
+                Download a new icon as SVG, for example from Phosphor Icons, which is free under the MIT license.
+              </li>
+              <li class="utility-list-item">
+                Open the SVG file in a text editor and replace every fill or stroke color value with currentColor.
+              </li>
+              <li class="utility-list-item">
+                Remove fixed width and height values, or set them to 100%, so the icon fills its wrapper class.
+              </li>
+              <li class="utility-list-item">
+                Find the icon&#x27;s w-embed wrapper in the component, paste the new SVG code in place of the old one and save.
+              </li>
+              <li class="utility-list-item">
+                Keep aria-hidden=&quot;true&quot; on icons that sit next to text, so screen readers skip them.
+              </li>
+            </ol>
+            <p class="text-size-regular">
+              To change an icon&#x27;s size, edit the width and height of its wrapper class. To change its color, change the text color of
+              the parent element, never the SVG itself.
+            </p>
+          </div>
+          <div id="interactions" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Interactions</h2>
+            <p class="text-size-regular">
+              Scroll, load, parallax and marquee motion run from the interaction script in public/js/site.js, built on GSAP. Each one is
+              switched on by a custom attribute, so you control motion from the markup without touching the script.
+            </p>
+            <h3 class="heading-style-6">Interaction map</h3>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Hero load sequence</strong>, data-hero=&quot;1&quot; to &quot;4&quot;: the first-screen
+                label, heading, summary and buttons or image fade up one after another on page load (0.9 s each, 0.12 s apart).
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Reveal up on scroll</strong>, data-reveal=&quot;up&quot;: the element fades up 32 px
+                when its top reaches 88% of the screen (0.8 s, plays once).
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Reveal stagger on scroll</strong>, data-reveal=&quot;stagger&quot;: put it on a grid or
+                list; its direct children fade up one after another, 0.08 s apart.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Reveal scale on scroll</strong>, data-reveal=&quot;scale&quot;: the element fades in and
+                scales from 96% to 100% (0.9 s).
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Image parallax scrub</strong>, data-parallax: goes on the overflow-hidden image wrapper;
+                the image inside moves slowly as you scroll.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Marquee loop</strong>, data-marquee: goes on the partner logo track, which holds two
+                identical logo groups and loops every 30 s.
+              </li>
+              <li class="utility-list-item">
+                <strong class="instructions-strong">Component interactions</strong>: FAQ item open and close, Primary Button and Link Button
+                hover rolls, and the Home tabs. These are tied to the component markup and need no attribute.
+              </li>
+            </ul>
+            <h3 class="heading-style-6">Change timing</h3>
+            <p class="text-size-regular">
+              The timings are part of the interaction data in public/js/site.js. They are tuned to the design, so change them only if you
+              need to, and test every page afterwards. The change applies to every element that uses that attribute.
+            </p>
+            <h3 class="heading-style-6">Turn an animation off</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">
+                One element: delete its data-hero, data-reveal, data-parallax or data-marquee attribute in the component. The element then
+                shows without motion.
+              </li>
+              <li class="utility-list-item">
+                One effect everywhere: remove that attribute from every component that uses it (search the src folder for it).
+              </li>
+              <li class="utility-list-item">
+                Keep the FAQ item markup intact, or rebuild the toggle, because the answers stay closed without the interaction.
+              </li>
+            </ol>
+            <p class="instructions-callout">
+              Visitors who turn on reduced motion in their system settings see the final state at once: no reveals, parallax or marquee
+              movement. Never add data-reveal to elements in the navbar, slider slides, tab panes, FAQ answers or marquee tracks.
+            </p>
+          </div>
+          <div id="gsap-animations" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">How to Edit GSAP Animations</h2>
+            <p class="text-size-regular">
+              The count-up numbers run from one short GSAP script, public/js/counters.js. It uses the GSAP core, ScrollTrigger and Observer
+              files in public/js/vendor, which the layout loads on every page, so no other library is added.
+            </p>
+            <h3 class="heading-style-6">Element map</h3>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                <strong class="instructions-strong">data-counter-number</strong>: the stat numbers on Home V1, Home V2, Home V3, About V1,
+                About V2 and About V3. Each number sits in its own span inside the stat text: &quot;whole&quot; counts up from zero in steps
+                of 1 (25, 120, 18, 7) and &quot;decimal&quot; in steps of 0.1 (4.9) when it scrolls into view. The k+ or + next to the span
+                is plain text and stays still. To change a number, edit the span text.
+              </li>
+            </ul>
+            <h3 class="heading-style-6">Values you can change</h3>
+            <ul role="list" class="utility-list">
+              <li class="utility-list-item">
+                Counter speed: duration: 2 (seconds, ease power2.out) in the script. It applies to every number.
+              </li>
+              <li class="utility-list-item">
+                Counter start point: start: &#x27;top 88%&#x27; in the script, which means the count begins when the number&#x27;s top
+                reaches 88% of the screen height.
+              </li>
+              <li class="utility-list-item">Step size: the snap value, 1 for whole numbers and 0.1 for decimals.</li>
+            </ul>
+            <div class="instructions-code">
+              duration: 2, /* seconds the count takes */
+              <br />
+              ease: &#x27;power2.out&#x27;, /* slows down near the final value */
+              <br />
+              start: &#x27;top 88%&#x27; /* begins when the number&#x27;s top reaches 88% of the screen */
+            </div>
+            <p class="text-size-regular">
+              Each number counts once, the first time it scrolls into view. Keep the duration between 1 and 3 seconds so the count feels
+              lively without holding visitors up.
+            </p>
+            <h3 class="heading-style-6">How to remove GSAP</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">
+                One element: delete the data-counter-number attribute on the number span. The number then shows as typed.
+              </li>
+              <li class="utility-list-item">
+                Everything: delete the counters.js script tag from src/layouts/BaseLayout.astro and save.
+              </li>
+              <li class="utility-list-item">
+                Rebuild the site. The layout does not depend on the script, and all other interactions keep working.
+              </li>
+            </ol>
+            <p class="instructions-callout">
+              The script does nothing for visitors who prefer reduced motion (numbers show their typed value) and does nothing on pages
+              without these attributes, so it never causes console errors.
+            </p>
+          </div>
+          <div id="smooth-scroll" data-reveal="up" class="instructions-block">
+            <h2 class="heading-style-4">Smooth scroll</h2>
+            <p class="text-size-regular">
+              Helareo uses the browser&#x27;s normal scrolling. Lenis smooth scroll is not included, but you can add it: it works with the
+              interactions and GSAP effects above.
+            </p>
+            <h3 class="heading-style-6">How to add Lenis</h3>
+            <ol role="list" class="utility-list">
+              <li class="utility-list-item">Open src/layouts/BaseLayout.astro.</li>
+              <li class="utility-list-item">Paste the code below after the counters.js script tag and save.</li>
+              <li class="utility-list-item">Scroll a few pages in the dev server to check the reveals still play.</li>
+            </ol>
+            <div class="instructions-code">
+              &lt;link rel=&quot;stylesheet&quot; href=&quot;https://unpkg.com/lenis@1/dist/lenis.css&quot;&gt;
+              <br />
+              &lt;script is:inline src=&quot;https://unpkg.com/lenis@1/dist/lenis.min.js&quot;&gt;&lt;/script&gt;
+              <br />
+              &lt;script is:inline&gt;
+              <br />
+              if (!window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches) {"{"}
+              <br />
+              var lenis = new Lenis({"{"} lerp: 0.1 {"}"});
+              <br />
+              lenis.on(&#x27;scroll&#x27;, ScrollTrigger.update);
+              <br />
+              gsap.ticker.add(function (time) {"{"} lenis.raf(time * 1000); {"}"});
+              <br />
+              gsap.ticker.lagSmoothing(0);
+              <br />
+              {"}"}
+              <br />
+              &lt;/script&gt;
+            </div>
+            <p class="text-size-regular">
+              The lerp value sets the smoothness: lower values such as 0.07 feel softer, higher values such as 0.15 feel closer to normal
+              scrolling.
+            </p>
+            <h3 class="heading-style-6">How to remove Lenis</h3>
+            <p class="text-size-regular">
+              Delete the whole Lenis code from the layout: the stylesheet link, the Lenis script tag and the init script below them. Save
+              and rebuild. Scrolling returns to normal and nothing else changes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+---
+import { serviceUrl, type Service } from '../../../lib/strapi';
+
+interface Props {
+  services: Service[];
+}
+
+const { services } = Astro.props;
+---
+
+<section class="section_service-detail-other">
+  <div class="section-gap">
+    <div class="container-main">
+      <div class="service-detail-other-wrapper">
+        <div data-reveal="up" class="service-detail-other-header">
+          <div class="section-header">
+            <div class="section-label">
+              <div class="section-label-dot"></div>
+              <div class="section-label-text">Explore more</div>
+            </div>
+            <h2 class="heading-style-2">Other services</h2>
+          </div>
+          <div class="service-detail-other-buttons">
+            <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;08f3d87e-0e0f-8d10-232a-70c373ea4721&quot;]]]" data-wf--primary-button--variant="dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="41b4cb91-28ad-6366-7993-3c57fe9f98bf" href="/services" class="primary-button w-variant-41b4cb91-28ad-6366-7993-3c57fe9f98bf w-inline-block">
+              <div class="primary-button-mask">
+                <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;08f3d87e-0e0f-8d10-232a-70c373ea4721&quot;]]]" class="primary-button-text">All services</div>
+                <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;08f3d87e-0e0f-8d10-232a-70c373ea4721&quot;]]]" class="primary-button-text-clone">All services</div>
+              </div>
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;08f3d87e-0e0f-8d10-232a-70c373ea4721&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+                </svg></div>
+            </a>
+          </div>
+        </div>
+        <div class="w-dyn-list">
+          <div data-reveal="stagger" role="list" class="service-detail-other-list w-dyn-items">
+            {services.map((item, i) => (
+              <div role="listitem" class="service-detail-other-item w-dyn-item">
+                <div class="service-detail-other-card">
+                  <a aria-hidden="true" data-img-hover="" tabindex="-1" href={serviceUrl(item)} class="service-detail-other-image-link w-inline-block"><img src={item.image?.url} alt={item.name} class="service-detail-cover-image">
+                    <div class="service-detail-other-number">{item.number}</div>
+                  </a>
+                  <div class="service-detail-other-body">
+                    <a href={serviceUrl(item)} class="service-detail-other-title-link w-inline-block">
+                      <h3 class="service-detail-other-title">{item.name}</h3>
+                    </a>
+                    <p class="service-detail-other-text">{item.excerpt}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {services.length === 0 && (
+            <div class="w-dyn-empty">
+              <div class="service-detail-empty-text">More services are on the way. Browse the full list on our Services page.</div>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

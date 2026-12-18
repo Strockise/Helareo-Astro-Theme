@@ -1,0 +1,130 @@
+---
+/** Site footer: brand, newsletter form, link columns, contact details and wordmark. */
+import { isCurrent } from '../config/site';
+
+interface Props {
+  /** Interaction id of the page (the newsletter form carries it, as in the original markup). */
+  pageId: string;
+}
+
+const { pageId } = Astro.props;
+const current = (href: string) => isCurrent(Astro.url.pathname, href);
+---
+
+<footer class="section_footer">
+  <div class="container-main">
+    <div class="footer-main">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a href="/" aria-current={current("/") ? 'page' : undefined} class={`footer-logo-link w-inline-block${current("/") ? ' w--current' : ''}`}><img src="/images/helareo-logo-white.svg" loading="lazy" alt="Helareo" class="footer-logo"></a>
+          <p class="footer-mission">Compassionate, expert care for every stage of life, across three San Diego clinics.</p>
+          <a data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;],[&quot;693f2df1-464f-8f69-e6c9-a7723c200341&quot;,&quot;a6878956-d163-279f-9ae2-94004b853c50&quot;]]]" data-wf--primary-button--variant="base-on-dark" data-wf-component-id="520770f8-c6cf-1dcd-1578-19c31c0fef81" data-wf-variant-state="924335dc-04a7-68d7-ef7b-d2bda632afbc" href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`primary-button w-variant-924335dc-04a7-68d7-ef7b-d2bda632afbc w-inline-block${current("/appointment") ? ' w--current' : ''}`}>
+            <div class="primary-button-mask">
+              <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef83&quot;],[&quot;693f2df1-464f-8f69-e6c9-a7723c200341&quot;,&quot;a6878956-d163-279f-9ae2-94004b853c50&quot;]]]" class="primary-button-text">Book appointment</div>
+              <div aria-hidden="true" data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef84&quot;],[&quot;693f2df1-464f-8f69-e6c9-a7723c200341&quot;,&quot;a6878956-d163-279f-9ae2-94004b853c50&quot;]]]" class="primary-button-text-clone">Book appointment</div>
+            </div>
+            <div data-wf-target="[[[&quot;520770f8-c6cf-1dcd-1578-19c31c0fef81&quot;,&quot;520770f8-c6cf-1dcd-1578-19c31c0fef85&quot;],[&quot;693f2df1-464f-8f69-e6c9-a7723c200341&quot;,&quot;a6878956-d163-279f-9ae2-94004b853c50&quot;]]]" class="primary-button-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="100%" height="100%" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 1 0 0-24zM6.3 11.35h8.944l-3.397-3.397.919-.919L17.732 12l-4.966 4.966-.919-.919 3.397-3.397H6.3z"></path>
+              </svg></div>
+          </a>
+        </div>
+        <div class="footer-newsletter">
+          <h2 class="footer-newsletter-title">Health tips in your inbox, once a month</h2>
+          <p class="footer-newsletter-text">Seasonal health reminders, clinic news and practical advice from our doctors. No spam, unsubscribe anytime.</p>
+          <div class="form-block w-form">
+            <form id="footer-newsletter-form" name="wf-form-Newsletter-Form" data-name="Newsletter Form" method="get" class="form" data-wf-page-id={pageId} data-wf-element-id="a6878956-d163-279f-9ae2-94004b853c58">
+              <div class="form-field"><label for="footer-email" class="form-label is-dark">Email address</label>
+                <div class="footer-form-row"><input class="form-input is-dark w-input" autocomplete="email" maxlength="256" name="Email" data-name="Email" placeholder="you@example.com" type="email" id="footer-email" required=""><input type="submit" data-wait="Subscribing..." class="form-submit-button is-dark w-button" value="Subscribe"></div>
+              </div>
+            </form>
+            <div class="form-success w-form-done">
+              <div class="form-success-text">Thanks! You&#x27;re on the list.</div>
+            </div>
+            <div class="form-error w-form-fail">
+              <div class="form-error-text">Something went wrong. Please check your email address and try again.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-reveal="stagger" class="footer-link-columns">
+        <div class="footer-link-column">
+          <div class="footer-column-title">Homepages</div>
+          <div class="footer-link-list">
+            <a href="/" aria-current={current("/") ? 'page' : undefined} class={`footer-link${current("/") ? ' w--current' : ''}`}>Home V1</a>
+            <a href="/home-v2" aria-current={current("/home-v2") ? 'page' : undefined} class={`footer-link${current("/home-v2") ? ' w--current' : ''}`}>Home V2</a>
+            <a href="/home-v3" aria-current={current("/home-v3") ? 'page' : undefined} class={`footer-link${current("/home-v3") ? ' w--current' : ''}`}>Home V3</a>
+          </div>
+        </div>
+        <div class="footer-link-column">
+          <div class="footer-column-title">About</div>
+          <div class="footer-link-list">
+            <a href="/about" aria-current={current("/about") ? 'page' : undefined} class={`footer-link${current("/about") ? ' w--current' : ''}`}>About V1</a>
+            <a href="/about-v2" aria-current={current("/about-v2") ? 'page' : undefined} class={`footer-link${current("/about-v2") ? ' w--current' : ''}`}>About V2</a>
+            <a href="/about-v3" aria-current={current("/about-v3") ? 'page' : undefined} class={`footer-link${current("/about-v3") ? ' w--current' : ''}`}>About V3</a>
+            <a href="/doctors" aria-current={current("/doctors") ? 'page' : undefined} class={`footer-link${current("/doctors") ? ' w--current' : ''}`}>Doctors</a>
+            <a href="/services" aria-current={current("/services") ? 'page' : undefined} class={`footer-link${current("/services") ? ' w--current' : ''}`}>Services</a>
+          </div>
+        </div>
+        <div class="footer-link-column">
+          <div class="footer-column-title">Pages</div>
+          <div class="footer-link-list">
+            <a href="/blog" aria-current={current("/blog") ? 'page' : undefined} class={`footer-link${current("/blog") ? ' w--current' : ''}`}>Blog</a>
+            <a href="/appointment" aria-current={current("/appointment") ? 'page' : undefined} class={`footer-link${current("/appointment") ? ' w--current' : ''}`}>Appointment</a>
+            <a href="/contact" aria-current={current("/contact") ? 'page' : undefined} class={`footer-link${current("/contact") ? ' w--current' : ''}`}>Contact V1</a>
+            <a href="/contact-v2" aria-current={current("/contact-v2") ? 'page' : undefined} class={`footer-link${current("/contact-v2") ? ' w--current' : ''}`}>Contact V2</a>
+            <a href="/contact-v3" aria-current={current("/contact-v3") ? 'page' : undefined} class={`footer-link${current("/contact-v3") ? ' w--current' : ''}`}>Contact V3</a>
+          </div>
+        </div>
+        <div class="footer-link-column">
+          <div class="footer-column-title">Utility</div>
+          <div class="footer-link-list">
+            <a href="/style-guide" aria-current={current("/style-guide") ? 'page' : undefined} class={`footer-link${current("/style-guide") ? ' w--current' : ''}`}>Style Guide</a>
+            <a href="/licenses" aria-current={current("/licenses") ? 'page' : undefined} class={`footer-link${current("/licenses") ? ' w--current' : ''}`}>Licenses</a>
+            <a href="/instructions" aria-current={current("/instructions") ? 'page' : undefined} class={`footer-link${current("/instructions") ? ' w--current' : ''}`}>Instructions</a>
+            <a href="/changelog" aria-current={current("/changelog") ? 'page' : undefined} class={`footer-link${current("/changelog") ? ' w--current' : ''}`}>Changelog</a>
+            <a href="/404" aria-current={current("/404") ? 'page' : undefined} class={`footer-link${current("/404") ? ' w--current' : ''}`}>404 Page</a>
+            <a href="/401" aria-current={current("/401") ? 'page' : undefined} class={`footer-link${current("/401") ? ' w--current' : ''}`}>Password</a>
+          </div>
+        </div>
+        <div class="footer-link-column">
+          <div class="footer-column-title">Contact</div>
+          <div class="footer-contact-list">
+            <p class="footer-contact-text">1240 Harbor Avenue, San Diego, CA 92101</p>
+            <a href="tel:+15550182460" class="footer-link">+1 (555) 018-2460</a>
+            <a href="mailto:care@example.com" class="footer-link">care@example.com</a>
+            <p class="footer-contact-text">Mon–Fri 8:00 am – 8:00 pm · Sat 9:00 am – 4:00 pm</p>
+          </div>
+          <div class="footer-social-grid">
+            <a aria-label="Facebook" href="https://www.facebook.com" target="_blank" class="footer-social-link w-inline-block"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="footer-social-icon">
+                <path d="M13.5 21v-7.5h2.53l.38-2.94H13.5V8.69c0-.85.24-1.43 1.46-1.43h1.56V4.63c-.27-.04-1.2-.12-2.27-.12-2.25 0-3.79 1.37-3.79 3.89v2.16H7.92v2.94h2.54V21h3.04z"></path>
+              </svg></a>
+            <a aria-label="Instagram" href="https://www.instagram.com" target="_blank" class="footer-social-link w-inline-block"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false" class="footer-social-icon">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4.2"></circle>
+                <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"></circle>
+              </svg></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com" target="_blank" class="footer-social-link w-inline-block"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="footer-social-icon">
+                <path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96zM3 9.75h3.96V21H3V9.75zm6.45 0h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4.01 0 4.75 2.64 4.75 6.07V21h-3.96v-5.03c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21H9.45V9.75z"></path>
+              </svg></a>
+            <a aria-label="YouTube" href="https://www.youtube.com" target="_blank" class="footer-social-link w-inline-block"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" class="footer-social-icon">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81zM10 15.02V8.98L15.2 12 10 15.02z"></path>
+              </svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-wordmark-wrap">
+    <div data-reveal="up" aria-hidden="true" class="display-text is-footer">Helareo</div>
+  </div>
+  <div class="container-main">
+    <div class="footer-bottom">
+      <div class="footer-copyright-text">© 2026 Helareo. All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="https://astro.build" target="_blank" class="footer-bottom-link">Powered by Astro</a>
+        <a href="/licenses" aria-current={current("/licenses") ? 'page' : undefined} class={`footer-bottom-link${current("/licenses") ? ' w--current' : ''}`}>Licenses</a>
+        <a href="/style-guide" aria-current={current("/style-guide") ? 'page' : undefined} class={`footer-bottom-link${current("/style-guide") ? ' w--current' : ''}`}>Style Guide</a>
+      </div>
+    </div>
+  </div>
+</footer>
